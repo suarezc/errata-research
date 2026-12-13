@@ -1,0 +1,11 @@
+{
+ "name": "base-40",
+ "title": "Base block with a socket",
+ "shape": {"type": "socket_block", "size": [0.04, 0.04, 0.025], "socket": 0.013, "floor": 0.007},
+ "mass_kg": 0.04,
+ "friction": 0.8,
+ "grasp": {"width": 0.04, "height": 0.015},
+ "rgba": [0.93, 0.56, 0.12, 1],
+ "measured": false,
+ "source": "nominal: the size, mass and friction were chosen for the prototype cell, and no such part has been made or measured"
+}

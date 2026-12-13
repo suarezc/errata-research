@@ -1,0 +1,328 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 906.8,
+  "cycles_started": 34,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.04925941140560916,
+        1.0361493210992012,
+        4.988354779507037
+      ]
+    },
+    "18": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.054923754167775125,
+        2.6565013386433085,
+        2.825663534467591
+      ]
+    },
+    "19": {
+      "fed": true,
+      "kind": "beside",
+      "station": "pin_in",
+      "throw": [
+        0.05729473446987128,
+        1.0083628074245388,
+        4.596091550693429
+      ]
+    },
+    "2": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "21": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "23": {
+      "fed": true,
+      "kind": "missing",
+      "station": "base_in",
+      "throw": [
+        0.04540843252523135,
+        0.18701329951877027,
+        1.9646056606331423
+      ]
+    },
+    "28": {
+      "fed": true,
+      "kind": "beside",
+      "station": "pin_in",
+      "throw": [
+        0.04868346714057697,
+        5.567279724665514,
+        2.4962277551327072
+      ]
+    },
+    "29": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.0458502249061654,
+        0.21083089501840813,
+        6.216607381355001
+      ]
+    },
+    "3": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.05266933969180983,
+        0.7623646132316221,
+        2.158282734369208
+      ]
+    },
+    "31": {
+      "fed": true,
+      "kind": "beside",
+      "station": "base_in",
+      "throw": [
+        0.04883316157987362,
+        0.4634559682970841,
+        6.013906194171492
+      ]
+    },
+    "33": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 1,
+      "when": 0.38047724630713
+    },
+    "7": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    }
+  },
+  "good": 33,
+  "left_loose": {
+    "base-40": 1,
+    "peg-12": 1
+  },
+  "left_over": "host in the fixture",
+  "maintenance": 0,
+  "people": 0,
+  "percent": 83.39,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 32.6,
+  "score": 130.4,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 1,
+    "peg-12": 1
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 44.7,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 78.1,
+      "cycle": 1,
+      "fault": null
+    },
+    {
+      "at_s": 111.4,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 144.7,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 167.7,
+      "cycle": 4,
+      "fault": null
+    },
+    {
+      "at_s": 190.7,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 213.8,
+      "cycle": 6,
+      "fault": null
+    },
+    {
+      "at_s": 247.1,
+      "cycle": 7,
+      "fault": null
+    },
+    {
+      "at_s": 270.1,
+      "cycle": 8,
+      "fault": null
+    },
+    {
+      "at_s": 293.1,
+      "cycle": 9,
+      "fault": null
+    },
+    {
+      "at_s": 316.1,
+      "cycle": 10,
+      "fault": null
+    },
+    {
+      "at_s": 339.2,
+      "cycle": 11,
+      "fault": null
+    },
+    {
+      "at_s": 362.2,
+      "cycle": 12,
+      "fault": null
+    },
+    {
+      "at_s": 385.2,
+      "cycle": 13,
+      "fault": null
+    },
+    {
+      "at_s": 408.2,
+      "cycle": 14,
+      "fault": null
+    },
+    {
+      "at_s": 431.3,
+      "cycle": 15,
+      "fault": null
+    },
+    {
+      "at_s": 454.3,
+      "cycle": 16,
+      "fault": null
+    },
+    {
+      "at_s": 477.3,
+      "cycle": 17,
+      "fault": null
+    },
+    {
+      "at_s": 510.6,
+      "cycle": 18,
+      "fault": null
+    },
+    {
+      "at_s": 543.9,
+      "cycle": 19,
+      "fault": null
+    },
+    {
+      "at_s": 567.0,
+      "cycle": 20,
+      "fault": null
+    },
+    {
+      "at_s": 600.3,
+      "cycle": 21,
+      "fault": null
+    },
+    {
+      "at_s": 623.3,
+      "cycle": 22,
+      "fault": null
+    },
+    {
+      "at_s": 656.6,
+      "cycle": 23,
+      "fault": null
+    },
+    {
+      "at_s": 679.7,
+      "cycle": 24,
+      "fault": null
+    },
+    {
+      "at_s": 702.7,
+      "cycle": 25,
+      "fault": null
+    },
+    {
+      "at_s": 725.7,
+      "cycle": 26,
+      "fault": null
+    },
+    {
+      "at_s": 748.7,
+      "cycle": 27,
+      "fault": null
+    },
+    {
+      "at_s": 782.0,
+      "cycle": 28,
+      "fault": null
+    },
+    {
+      "at_s": 815.4,
+      "cycle": 29,
+      "fault": null
+    },
+    {
+      "at_s": 838.4,
+      "cycle": 30,
+      "fault": null
+    },
+    {
+      "at_s": 871.7,
+      "cycle": 31,
+      "fault": null
+    },
+    {
+      "at_s": 894.7,
+      "cycle": 32,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 906.8,
+      "at_step": 1,
+      "cycle": 33,
+      "during": "over fixture with peg-12",
+      "jaw_mm": 69.3,
+      "stopped": "nothing in the jaw"
+    }
+  ],
+  "task": "operate-everything",
+  "tool_calls": 25
+}

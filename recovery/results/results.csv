@@ -1,0 +1,58 @@
+test,condition,successes,episodes,low,high,log
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock policy,1,40,0.004,0.129,logs/s1-Ad.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock policy with the tuned rescue program taking over,40,40,0.912,1.0,logs/s1-B.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock policy with the one-shot rescue program taking over,39,40,0.871,0.996,logs/s2m-B.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",fine-tuned on 10 rescues from the tuned program,37,40,0.801,0.974,logs/sc-D10-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",fine-tuned on 25 rescues from the tuned program,37,40,0.801,0.974,logs/sc-D25-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",fine-tuned on 50 rescues from the tuned program,36,40,0.769,0.96,logs/sc-D50-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",fine-tuned on 100 rescues from the tuned program,38,40,0.835,0.986,logs/sc-D100-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039","fine-tuned on the same 100 rescues, second training",34,40,0.709,0.929,logs/sc-D100b-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",fine-tuned on 100 rescues from the one-shot program,35,40,0.739,0.945,logs/sc-D100m-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039","control: fine-tuned on 25 undisturbed episodes, no rescues",0,40,0.0,0.088,logs/sc-C-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039","control: fine-tuned on 191 undisturbed episodes, no rescues",0,40,0.0,0.088,logs/sc-E-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",fine-tuned on 100 rescues with 120 episodes of the original training set added,35,40,0.739,0.945,logs/sc-R50-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",fine-tuned on 100 rescues with 440 episodes of the original training set added,29,40,0.572,0.839,logs/sc-R80-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock policy with the reflex beside it,38,40,0.835,0.986,logs/w-home-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock policy with the reflex that keeps no memory of earlier steps,31,40,0.625,0.877,logs/w-reflex-shut-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus the attention part of the 100-rescue weight change,38,40,0.835,0.986,logs/sc-w-attn-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus the MLP part of the 100-rescue weight change,6,40,0.071,0.291,logs/sc-w-mlp-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus the weight change in layers 0 to 5,17,40,0.285,0.578,logs/sc-w-Llo-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus the weight change in layers 6 to 10,7,40,0.087,0.319,logs/sc-w-Lmid-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus the weight change in layers 11 to 15,1,40,0.004,0.129,logs/sc-w-Lhi-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus 25% of the weight change,6,40,0.071,0.291,logs/sc-w-a25-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus 50% of the weight change,25,40,0.47,0.758,logs/sc-w-a50-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",stock plus 75% of the weight change,39,40,0.871,0.996,logs/sc-w-a75-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039","weight edit, first version",1,40,0.004,0.129,logs/sc-w-edit1-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039","weight edit, refitted on the edited model's own states",14,40,0.221,0.505,logs/sc-w-edit5-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039","weight edit, position read-out refitted too",16,40,0.263,0.554,logs/sc-w-edit7-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",weight edit control: sign reversed,0,40,0.0,0.088,logs/sc-w-edit5neg-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",weight edit control: random trigger direction,0,40,0.0,0.088,logs/sc-w-edit5rnd-d.world.jsonl
+"task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039","weight edit, trigger refitted further",7,40,0.087,0.319,logs/sc-w-edit6-d.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",stock policy,20,20,0.839,1.0,logs/s1-Au.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",fine-tuned on 10 rescues from the tuned program,17,20,0.64,0.948,logs/sc-D10-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",fine-tuned on 25 rescues from the tuned program,19,20,0.764,0.991,logs/sc-D25-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",fine-tuned on 50 rescues from the tuned program,18,20,0.699,0.972,logs/sc-D50-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",fine-tuned on 100 rescues from the tuned program,20,20,0.839,1.0,logs/sc-D100-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059","fine-tuned on the same 100 rescues, second training",18,20,0.699,0.972,logs/sc-D100b-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",fine-tuned on 100 rescues from the one-shot program,19,20,0.764,0.991,logs/sc-D100m-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059","control: fine-tuned on 25 undisturbed episodes, no rescues",20,20,0.839,1.0,logs/sc-C-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059","control: fine-tuned on 191 undisturbed episodes, no rescues",20,20,0.839,1.0,logs/sc-E-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",fine-tuned on 100 rescues with 120 episodes of the original training set added,20,20,0.839,1.0,logs/sc-R50-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",fine-tuned on 100 rescues with 440 episodes of the original training set added,16,20,0.584,0.919,logs/sc-R80-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",stock policy with the reflex beside it,20,20,0.839,1.0,logs/w-home-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059",stock plus the attention part of the 100-rescue weight change,20,20,0.839,1.0,logs/sc-w-attn-u.world.jsonl
+"task 2, nothing changed; seeds 200040 to 200059","weight edit, position read-out refitted too",19,20,0.764,0.991,logs/sc-w-edit7-u.world.jsonl
+"task 2, bowl put back 4 cm from where it started; seeds 200000 to 200039",stock policy,0,40,0.0,0.088,logs/s6-A.world.jsonl
+"task 2, bowl put back 4 cm from where it started; seeds 200000 to 200039",fine-tuned on 100 rescues from the tuned program,32,40,0.652,0.895,logs/s6-D100.world.jsonl
+"task 2, bowl put back 4 cm from where it started; seeds 200000 to 200039",stock policy with the reflex beside it,30,40,0.598,0.858,logs/w-watch-4cm.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",stock policy,84,100,0.756,0.899,logs/std.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",fine-tuned on 10 rescues from the tuned program,33,100,0.246,0.427,logs/std-D10.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",fine-tuned on 100 rescues from the tuned program,45,100,0.356,0.548,logs/std5.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",fine-tuned on 100 rescues from the one-shot program,38,100,0.291,0.478,logs/std5m.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",fine-tuned on 100 rescues with 120 episodes of the original training set added,80,100,0.711,0.867,logs/std5R50.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",fine-tuned on 100 rescues with 440 episodes of the original training set added,83,100,0.745,0.891,logs/std5R80.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",stock policy with the reflex beside it,87,100,0.79,0.922,logs/std-watch.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",stock plus the attention part of the 100-rescue weight change,74,100,0.646,0.816,logs/std-w-attn.world.jsonl
+"LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed","weight edit, position read-out refitted too",42,100,0.328,0.518,logs/std-edit7.world.jsonl
+"LIBERO-Object, ten tasks, ten stored starts each, nothing changed",stock policy,77,100,0.678,0.842,logs/obj-stock.world.jsonl
+"LIBERO-Object, ten tasks, ten stored starts each, nothing changed",fine-tuned on 100 rescues with 120 episodes of the original training set added,87,100,0.79,0.922,logs/obj-R50.world.jsonl

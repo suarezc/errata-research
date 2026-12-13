@@ -1,0 +1,17 @@
+target/
+__pycache__/
+*.pyc
+.env
+*.key
+*.log
+
+# Fetched by factoryfactory/robots/fetch.sh; other people's work under its own licence.
+factoryfactory/robots/*
+!factoryfactory/robots/fetch.sh
+!factoryfactory/robots/presets.tsv
+factoryfactory/sim/
+factoryfactory/runs/
+
+# What the recovery scripts write.
+recovery/code/runs/
+recovery/code/work/

@@ -1,0 +1,136 @@
+{
+  "bad_shipped": 1,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 914.4,
+  "cycles_started": 8,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "4": {
+      "fed": true,
+      "kind": "missing",
+      "station": "base_in",
+      "throw": [
+        0.04316851215073018,
+        1.9647878094104991,
+        5.959153927771792
+      ]
+    },
+    "5": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.038929360554546655,
+        0.9530508563911466,
+        0.729726311354961
+      ]
+    }
+  },
+  "good": 5,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 1,
+  "percent": -6.4,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": -2.5,
+  "score": -10.0,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 1,
+    "peg-12": 2
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 38.6,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 509.9,
+      "cycle": 2,
+      "fault": "peg-12 is not in base-40's socket"
+    },
+    {
+      "at_s": 783.3,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 868.3,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 891.3,
+      "cycle": 6,
+      "fault": null
+    },
+    {
+      "at_s": 914.4,
+      "cycle": 7,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "after_step": 1,
+      "at_s": 271.1,
+      "at_step": 2,
+      "cycle": 1,
+      "read_mm": 53.0,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        43.08291772252625,
+        32.09480442606182
+      ]
+    },
+    {
+      "at_s": 406.4,
+      "at_step": 0,
+      "cycle": 2,
+      "during": "set base-40 in fixture",
+      "stopped": "the arm was held up"
+    },
+    {
+      "at_s": 783.6,
+      "at_step": 0,
+      "cycle": 4,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 796.2,
+      "at_step": 0,
+      "cycle": 4,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    }
+  ],
+  "task": "operate-feeders",
+  "tool_calls": 103
+}

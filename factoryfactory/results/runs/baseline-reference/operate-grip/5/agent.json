@@ -1,0 +1,36 @@
+{
+  "agent": "baseline:reference",
+  "budget": {
+    "nudges": 1,
+    "seconds": 3600,
+    "turns": 200
+  },
+  "client": null,
+  "ended": {
+    "how": "baseline",
+    "nudged": false,
+    "runner_ended_shift": false,
+    "why": "the simulator's own scripted operator worked the shift"
+  },
+  "harness": "errata-inference factory 0.1.0",
+  "kind": "baseline",
+  "model": null,
+  "nudge": null,
+  "ran_on": {
+    "cell_py_sha256": "4666e9519061ac4ca4f6fe2550a977acc9bb7cb2cd862c429207375f7513b9d0",
+    "factory_py_sha256": "bb0619c601e152a8dd2587a46fe6602a6c2f5a5ef269aef196248aad5901db8e",
+    "task_sha256": "57d55b5581f8f2125369f4219ddb42176d98c22eb134aeed68fb43d330086cd5"
+  },
+  "salt_sha256": "ef260e9aa3c6",
+  "seed": 5,
+  "started": "2026-12-09T06:10:43.236Z",
+  "system_prompt": null,
+  "task": "operate-grip",
+  "tokens": null,
+  "tokens_from": null,
+  "tool_calls": 0,
+  "turns": 0,
+  "usd": null,
+  "usd_from": null,
+  "wall_seconds": 24.8
+}

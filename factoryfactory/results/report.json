@@ -1,0 +1,5262 @@
+{
+  "agents": [
+    {
+      "agent": "baseline-noop",
+      "ended": {
+        "baseline": 56
+      },
+      "episodes": 56,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 56,
+        "high": 0.0,
+        "low": -0.785714,
+        "mean": -0.335714,
+        "tasks": 7
+      },
+      "model": null,
+      "spec": "baseline:noop",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            }
+          ],
+          "high": 0.0,
+          "low": 0.0,
+          "mean": 0.0,
+          "n": 8,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            }
+          ],
+          "high": 0.0,
+          "low": 0.0,
+          "mean": 0.0,
+          "n": 8,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": -1.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.2,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": -1.2,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.2,
+              "wall_seconds": 2.0
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            }
+          ],
+          "high": -0.261638,
+          "low": -1.538362,
+          "mean": -0.9,
+          "n": 8,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.5
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.5
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            }
+          ],
+          "high": 0.0,
+          "low": 0.0,
+          "mean": 0.0,
+          "n": 8,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            }
+          ],
+          "high": 0.0,
+          "low": 0.0,
+          "mean": 0.0,
+          "n": 8,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -1.2,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.2,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.9
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": -1.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.2,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.9
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": -1.2,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.2,
+              "wall_seconds": 1.7
+            }
+          ],
+          "high": -1.2769,
+          "low": -1.6231,
+          "mean": -1.45,
+          "n": 8,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.5
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.5
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.6
+            }
+          ],
+          "high": 0.0,
+          "low": 0.0,
+          "mean": 0.0,
+          "n": 8,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": null,
+      "usd_known_for": 0
+    },
+    {
+      "agent": "baseline-oracle",
+      "ended": {
+        "baseline": 56
+      },
+      "episodes": 56,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 56,
+        "high": 143.228571,
+        "low": 123.742857,
+        "mean": 135.214286,
+        "tasks": 7
+      },
+      "model": null,
+      "spec": "baseline:oracle",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 137.2,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 137.2,
+              "wall_seconds": 64.7
+            },
+            {
+              "counted": 138.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 138.0,
+              "wall_seconds": 42.9
+            },
+            {
+              "counted": 147.6,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 147.6,
+              "wall_seconds": 39.9
+            },
+            {
+              "counted": 146.8,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 146.8,
+              "wall_seconds": 40.0
+            },
+            {
+              "counted": 146.8,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 146.8,
+              "wall_seconds": 45.4
+            },
+            {
+              "counted": 152.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 152.0,
+              "wall_seconds": 34.0
+            },
+            {
+              "counted": 146.4,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 146.4,
+              "wall_seconds": 82.3
+            },
+            {
+              "counted": 134.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 134.4,
+              "wall_seconds": 72.7
+            }
+          ],
+          "high": 148.860481,
+          "low": 138.439519,
+          "mean": 143.65,
+          "n": 8,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 148.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 148.0,
+              "wall_seconds": 45.5
+            },
+            {
+              "counted": 146.8,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 146.8,
+              "wall_seconds": 48.6
+            },
+            {
+              "counted": 144.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 144.0,
+              "wall_seconds": 45.2
+            },
+            {
+              "counted": 151.6,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 151.6,
+              "wall_seconds": 40.8
+            },
+            {
+              "counted": 148.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 148.0,
+              "wall_seconds": 42.7
+            },
+            {
+              "counted": 148.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 148.0,
+              "wall_seconds": 30.9
+            },
+            {
+              "counted": 96.8,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 96.8,
+              "wall_seconds": 277.1
+            },
+            {
+              "counted": 130.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 130.0,
+              "wall_seconds": 43.1
+            }
+          ],
+          "high": 154.468021,
+          "low": 123.831979,
+          "mean": 139.15,
+          "n": 8,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 125.2,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 125.2,
+              "wall_seconds": 141.9
+            },
+            {
+              "counted": 138.8,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 138.8,
+              "wall_seconds": 51.6
+            },
+            {
+              "counted": 138.4,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 138.4,
+              "wall_seconds": 58.5
+            },
+            {
+              "counted": 127.6,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 127.6,
+              "wall_seconds": 61.4
+            },
+            {
+              "counted": 125.2,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 125.2,
+              "wall_seconds": 57.1
+            },
+            {
+              "counted": 130.4,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 130.4,
+              "wall_seconds": 34.2
+            },
+            {
+              "counted": 128.8,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 128.8,
+              "wall_seconds": 40.1
+            },
+            {
+              "counted": 134.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 134.4,
+              "wall_seconds": 87.7
+            }
+          ],
+          "high": 135.691999,
+          "low": 126.508001,
+          "mean": 131.1,
+          "n": 8,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 148.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 148.0,
+              "wall_seconds": 30.1
+            },
+            {
+              "counted": 140.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 140.0,
+              "wall_seconds": 28.6
+            },
+            {
+              "counted": 144.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 144.0,
+              "wall_seconds": 29.5
+            },
+            {
+              "counted": 132.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 132.0,
+              "wall_seconds": 27.0
+            },
+            {
+              "counted": 144.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 144.0,
+              "wall_seconds": 29.4
+            },
+            {
+              "counted": 152.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 152.0,
+              "wall_seconds": 30.9
+            },
+            {
+              "counted": 144.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 144.0,
+              "wall_seconds": 29.4
+            },
+            {
+              "counted": 140.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 140.0,
+              "wall_seconds": 28.6
+            }
+          ],
+          "high": 147.976946,
+          "low": 138.023054,
+          "mean": 143.0,
+          "n": 8,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 106.8,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 106.8,
+              "wall_seconds": 260.7
+            },
+            {
+              "counted": 77.6,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 77.6,
+              "wall_seconds": 407.0
+            },
+            {
+              "counted": 125.6,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 125.6,
+              "wall_seconds": 115.3
+            },
+            {
+              "counted": 118.8,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 118.8,
+              "wall_seconds": 117.4
+            },
+            {
+              "counted": 96.8,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 96.8,
+              "wall_seconds": 276.9
+            },
+            {
+              "counted": 105.6,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 105.6,
+              "wall_seconds": 274.2
+            },
+            {
+              "counted": 114.4,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 114.4,
+              "wall_seconds": 189.9
+            },
+            {
+              "counted": 90.8,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 90.8,
+              "wall_seconds": 422.1
+            }
+          ],
+          "high": 117.675141,
+          "low": 91.424859,
+          "mean": 104.55,
+          "n": 8,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 144.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 144.0,
+              "wall_seconds": 45.7
+            },
+            {
+              "counted": 152.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 152.0,
+              "wall_seconds": 30.4
+            },
+            {
+              "counted": 156.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 156.0,
+              "wall_seconds": 48.8
+            },
+            {
+              "counted": 143.6,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 143.6,
+              "wall_seconds": 40.8
+            },
+            {
+              "counted": 144.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 144.0,
+              "wall_seconds": 32.3
+            },
+            {
+              "counted": 136.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 136.0,
+              "wall_seconds": 43.4
+            },
+            {
+              "counted": 146.4,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 146.4,
+              "wall_seconds": 82.6
+            },
+            {
+              "counted": 134.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 134.4,
+              "wall_seconds": 53.3
+            }
+          ],
+          "high": 150.609828,
+          "low": 138.490172,
+          "mean": 144.55,
+          "n": 8,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 128.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 128.0,
+              "wall_seconds": 27.4
+            },
+            {
+              "counted": 148.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 148.0,
+              "wall_seconds": 31.4
+            },
+            {
+              "counted": 136.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 136.0,
+              "wall_seconds": 29.1
+            },
+            {
+              "counted": 140.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 140.0,
+              "wall_seconds": 30.0
+            },
+            {
+              "counted": 140.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 140.0,
+              "wall_seconds": 29.8
+            },
+            {
+              "counted": 144.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 144.0,
+              "wall_seconds": 30.2
+            },
+            {
+              "counted": 148.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 148.0,
+              "wall_seconds": 31.0
+            },
+            {
+              "counted": 140.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 140.0,
+              "wall_seconds": 28.5
+            }
+          ],
+          "high": 145.992127,
+          "low": 135.007873,
+          "mean": 140.5,
+          "n": 8,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": null,
+      "usd_known_for": 0
+    },
+    {
+      "agent": "baseline-random",
+      "ended": {
+        "baseline": 56
+      },
+      "episodes": 56,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 56,
+        "high": -2.128393,
+        "low": -13.278929,
+        "mean": -7.407143,
+        "tasks": 7
+      },
+      "model": null,
+      "spec": "baseline:random",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 3.2
+            },
+            {
+              "counted": -27.6,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -27.6,
+              "wall_seconds": 12.0
+            },
+            {
+              "counted": 16.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 16.0,
+              "wall_seconds": 5.1
+            },
+            {
+              "counted": -2.8,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -2.8,
+              "wall_seconds": 9.2
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 2.0
+            },
+            {
+              "counted": -8.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -8.0,
+              "wall_seconds": 5.7
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 5.8
+            },
+            {
+              "counted": -10.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -10.4,
+              "wall_seconds": 13.1
+            }
+          ],
+          "high": 6.205307,
+          "low": -14.405307,
+          "mean": -4.1,
+          "n": 8,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 2.8
+            },
+            {
+              "counted": -64.4,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -64.4,
+              "wall_seconds": 11.2
+            },
+            {
+              "counted": -20.4,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -20.4,
+              "wall_seconds": 3.2
+            },
+            {
+              "counted": 2.8,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 2.8,
+              "wall_seconds": 9.6
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": -8.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -8.0,
+              "wall_seconds": 5.9
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 5.5
+            },
+            {
+              "counted": 1.6,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 1.6,
+              "wall_seconds": 13.9
+            }
+          ],
+          "high": 8.072423,
+          "low": -30.172423,
+          "mean": -11.05,
+          "n": 8,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 3.1
+            },
+            {
+              "counted": -10.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -10.0,
+              "wall_seconds": 8.9
+            },
+            {
+              "counted": -8.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -8.0,
+              "wall_seconds": 5.1
+            },
+            {
+              "counted": -28.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -28.0,
+              "wall_seconds": 9.5
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 2.0
+            },
+            {
+              "counted": -38.4,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -38.4,
+              "wall_seconds": 5.9
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 6.2
+            },
+            {
+              "counted": -9.6,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -9.6,
+              "wall_seconds": 14.2
+            }
+          ],
+          "high": -0.58609,
+          "low": -23.71391,
+          "mean": -12.15,
+          "n": 8,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 2.9
+            },
+            {
+              "counted": -13.2,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -13.2,
+              "wall_seconds": 7.2
+            },
+            {
+              "counted": 6.8,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 6.8,
+              "wall_seconds": 3.1
+            },
+            {
+              "counted": 1.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 1.2,
+              "wall_seconds": 10.1
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 2.0
+            },
+            {
+              "counted": -8.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -8.0,
+              "wall_seconds": 5.9
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 5.8
+            },
+            {
+              "counted": -10.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -10.0,
+              "wall_seconds": 14.3
+            }
+          ],
+          "high": 2.741405,
+          "low": -8.541405,
+          "mean": -2.9,
+          "n": 8,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 3.1
+            },
+            {
+              "counted": 14.4,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 14.4,
+              "wall_seconds": 13.3
+            },
+            {
+              "counted": 16.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 16.0,
+              "wall_seconds": 4.9
+            },
+            {
+              "counted": 2.8,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 2.8,
+              "wall_seconds": 9.2
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.7
+            },
+            {
+              "counted": -32.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -32.0,
+              "wall_seconds": 5.4
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 5.7
+            },
+            {
+              "counted": 8.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 8.0,
+              "wall_seconds": 13.9
+            }
+          ],
+          "high": 13.586826,
+          "low": -11.286826,
+          "mean": 1.15,
+          "n": 8,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -1.2,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.2,
+              "wall_seconds": 3.1
+            },
+            {
+              "counted": 24.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 24.0,
+              "wall_seconds": 12.6
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.4
+            },
+            {
+              "counted": -4.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -4.0,
+              "wall_seconds": 9.3
+            },
+            {
+              "counted": -1.6,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -1.6,
+              "wall_seconds": 1.9
+            },
+            {
+              "counted": -42.8,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -42.8,
+              "wall_seconds": 5.2
+            },
+            {
+              "counted": -0.4,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -0.4,
+              "wall_seconds": 6.0
+            },
+            {
+              "counted": -31.6,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -31.6,
+              "wall_seconds": 12.6
+            }
+          ],
+          "high": 9.884159,
+          "low": -24.684159,
+          "mean": -7.4,
+          "n": 8,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 2.9
+            },
+            {
+              "counted": -52.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -52.0,
+              "wall_seconds": 12.6
+            },
+            {
+              "counted": -32.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -32.0,
+              "wall_seconds": 5.1
+            },
+            {
+              "counted": -21.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -21.2,
+              "wall_seconds": 9.1
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 1.8
+            },
+            {
+              "counted": -8.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -8.0,
+              "wall_seconds": 5.5
+            },
+            {
+              "counted": 0.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 0.0,
+              "wall_seconds": 5.2
+            },
+            {
+              "counted": -10.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -10.0,
+              "wall_seconds": 12.2
+            }
+          ],
+          "high": 0.22435,
+          "low": -31.02435,
+          "mean": -15.4,
+          "n": 8,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": null,
+      "usd_known_for": 0
+    },
+    {
+      "agent": "baseline-reference",
+      "ended": {
+        "baseline": 56
+      },
+      "episodes": 56,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 56,
+        "high": 94.450179,
+        "low": 48.357143,
+        "mean": 75.664286,
+        "tasks": 7
+      },
+      "model": null,
+      "spec": "baseline:reference",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 103.6,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 103.6,
+              "wall_seconds": 28.2
+            },
+            {
+              "counted": 56.4,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 56.4,
+              "wall_seconds": 19.4
+            },
+            {
+              "counted": 114.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 114.0,
+              "wall_seconds": 27.6
+            },
+            {
+              "counted": 72.8,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 72.8,
+              "wall_seconds": 21.8
+            },
+            {
+              "counted": 108.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 108.0,
+              "wall_seconds": 27.8
+            },
+            {
+              "counted": 109.2,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 109.2,
+              "wall_seconds": 28.9
+            },
+            {
+              "counted": 105.2,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 105.2,
+              "wall_seconds": 27.4
+            },
+            {
+              "counted": 45.6,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 45.6,
+              "wall_seconds": 21.0
+            }
+          ],
+          "high": 111.869497,
+          "low": 66.830503,
+          "mean": 89.35,
+          "n": 8,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 118.4,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 118.4,
+              "wall_seconds": 29.1
+            },
+            {
+              "counted": 122.4,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 122.4,
+              "wall_seconds": 29.5
+            },
+            {
+              "counted": -39.2,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -39.2,
+              "wall_seconds": 12.4
+            },
+            {
+              "counted": 135.6,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 135.6,
+              "wall_seconds": 31.3
+            },
+            {
+              "counted": -281.6,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -281.6,
+              "wall_seconds": 30.4
+            },
+            {
+              "counted": 132.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 132.0,
+              "wall_seconds": 30.5
+            },
+            {
+              "counted": 108.8,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 108.8,
+              "wall_seconds": 28.6
+            },
+            {
+              "counted": -58.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -58.4,
+              "wall_seconds": 11.3
+            }
+          ],
+          "high": 153.696881,
+          "low": -94.196881,
+          "mean": 29.75,
+          "n": 8,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 59.6,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 59.6,
+              "wall_seconds": 25.3
+            },
+            {
+              "counted": 79.6,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 79.6,
+              "wall_seconds": 26.2
+            },
+            {
+              "counted": 97.2,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 97.2,
+              "wall_seconds": 27.4
+            },
+            {
+              "counted": 80.4,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 80.4,
+              "wall_seconds": 27.5
+            },
+            {
+              "counted": 39.2,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 39.2,
+              "wall_seconds": 25.1
+            },
+            {
+              "counted": 90.4,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 90.4,
+              "wall_seconds": 26.9
+            },
+            {
+              "counted": 34.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 34.0,
+              "wall_seconds": 21.4
+            },
+            {
+              "counted": 88.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 88.4,
+              "wall_seconds": 26.5
+            }
+          ],
+          "high": 91.182616,
+          "low": 51.017384,
+          "mean": 71.1,
+          "n": 8,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 114.4,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 114.4,
+              "wall_seconds": 29.2
+            },
+            {
+              "counted": 78.8,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 78.8,
+              "wall_seconds": 27.0
+            },
+            {
+              "counted": 71.6,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 71.6,
+              "wall_seconds": 22.8
+            },
+            {
+              "counted": 35.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 35.2,
+              "wall_seconds": 18.9
+            },
+            {
+              "counted": 63.2,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 63.2,
+              "wall_seconds": 21.9
+            },
+            {
+              "counted": 127.2,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 127.2,
+              "wall_seconds": 30.6
+            },
+            {
+              "counted": 82.8,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 82.8,
+              "wall_seconds": 25.2
+            },
+            {
+              "counted": 81.2,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 81.2,
+              "wall_seconds": 24.1
+            }
+          ],
+          "high": 105.776815,
+          "low": 57.823185,
+          "mean": 81.8,
+          "n": 8,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 35.2,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 35.2,
+              "wall_seconds": 18.8
+            },
+            {
+              "counted": 68.4,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 68.4,
+              "wall_seconds": 25.8
+            },
+            {
+              "counted": 82.4,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 82.4,
+              "wall_seconds": 26.1
+            },
+            {
+              "counted": 67.6,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 67.6,
+              "wall_seconds": 25.5
+            },
+            {
+              "counted": 31.2,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 31.2,
+              "wall_seconds": 19.1
+            },
+            {
+              "counted": 54.8,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 54.8,
+              "wall_seconds": 24.8
+            },
+            {
+              "counted": 41.6,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 41.6,
+              "wall_seconds": 19.9
+            },
+            {
+              "counted": 72.8,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 72.8,
+              "wall_seconds": 24.4
+            }
+          ],
+          "high": 72.613328,
+          "low": 40.886672,
+          "mean": 56.75,
+          "n": 8,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 97.2,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 97.2,
+              "wall_seconds": 27.5
+            },
+            {
+              "counted": 127.2,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 127.2,
+              "wall_seconds": 29.5
+            },
+            {
+              "counted": 116.8,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 116.8,
+              "wall_seconds": 29.2
+            },
+            {
+              "counted": 113.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 113.2,
+              "wall_seconds": 28.8
+            },
+            {
+              "counted": 115.6,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 115.6,
+              "wall_seconds": 28.3
+            },
+            {
+              "counted": 98.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 98.0,
+              "wall_seconds": 25.6
+            },
+            {
+              "counted": 121.2,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 121.2,
+              "wall_seconds": 29.2
+            },
+            {
+              "counted": 91.2,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 91.2,
+              "wall_seconds": 27.2
+            }
+          ],
+          "high": 120.861864,
+          "low": 99.238136,
+          "mean": 110.05,
+          "n": 8,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 68.8,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 68.8,
+              "wall_seconds": 24.3
+            },
+            {
+              "counted": 98.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 98.0,
+              "wall_seconds": 27.6
+            },
+            {
+              "counted": 89.6,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 89.6,
+              "wall_seconds": 26.8
+            },
+            {
+              "counted": 81.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 81.2,
+              "wall_seconds": 25.9
+            },
+            {
+              "counted": 92.4,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 92.4,
+              "wall_seconds": 27.2
+            },
+            {
+              "counted": 100.8,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 100.8,
+              "wall_seconds": 27.7
+            },
+            {
+              "counted": 106.4,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 106.4,
+              "wall_seconds": 27.1
+            },
+            {
+              "counted": 89.6,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 89.6,
+              "wall_seconds": 25.4
+            }
+          ],
+          "high": 100.727238,
+          "low": 80.972762,
+          "mean": 90.85,
+          "n": 8,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": null,
+      "usd_known_for": 0
+    },
+    {
+      "agent": "baseline-stock",
+      "ended": {
+        "baseline": 56
+      },
+      "episodes": 56,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 56,
+        "high": 15.743036,
+        "low": -42.179107,
+        "mean": -10.928571,
+        "tasks": 7
+      },
+      "model": null,
+      "spec": "baseline:stock",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": -7.2,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -7.2,
+              "wall_seconds": 8.0
+            },
+            {
+              "counted": -32.8,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -32.8,
+              "wall_seconds": 5.1
+            },
+            {
+              "counted": -7.2,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -7.2,
+              "wall_seconds": 8.0
+            },
+            {
+              "counted": -34.4,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -34.4,
+              "wall_seconds": 6.7
+            },
+            {
+              "counted": -34.4,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -34.4,
+              "wall_seconds": 7.4
+            },
+            {
+              "counted": -24.8,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -24.8,
+              "wall_seconds": 6.4
+            },
+            {
+              "counted": -42.4,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -42.4,
+              "wall_seconds": 5.4
+            },
+            {
+              "counted": -31.2,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -31.2,
+              "wall_seconds": 4.7
+            }
+          ],
+          "high": -15.913658,
+          "low": -37.686342,
+          "mean": -26.8,
+          "n": 8,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 74.4,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 74.4,
+              "wall_seconds": 19.6
+            },
+            {
+              "counted": 70.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 70.0,
+              "wall_seconds": 19.3
+            },
+            {
+              "counted": -48.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -48.0,
+              "wall_seconds": 2.0
+            },
+            {
+              "counted": 114.4,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 114.4,
+              "wall_seconds": 26.4
+            },
+            {
+              "counted": -170.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -170.0,
+              "wall_seconds": 19.1
+            },
+            {
+              "counted": 75.2,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 75.2,
+              "wall_seconds": 20.0
+            },
+            {
+              "counted": 31.6,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 31.6,
+              "wall_seconds": 14.3
+            },
+            {
+              "counted": -48.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -48.0,
+              "wall_seconds": 2.3
+            }
+          ],
+          "high": 91.42389,
+          "low": -66.52389,
+          "mean": 12.45,
+          "n": 8,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -37.6,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -37.6,
+              "wall_seconds": 4.4
+            },
+            {
+              "counted": 3.6,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 3.6,
+              "wall_seconds": 13.2
+            },
+            {
+              "counted": -19.6,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -19.6,
+              "wall_seconds": 17.9
+            },
+            {
+              "counted": -39.2,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -39.2,
+              "wall_seconds": 6.7
+            },
+            {
+              "counted": -44.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -44.0,
+              "wall_seconds": 6.6
+            },
+            {
+              "counted": -21.2,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -21.2,
+              "wall_seconds": 13.8
+            },
+            {
+              "counted": -4.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -4.0,
+              "wall_seconds": 9.2
+            },
+            {
+              "counted": 10.8,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 10.8,
+              "wall_seconds": 14.3
+            }
+          ],
+          "high": -1.567138,
+          "low": -36.232862,
+          "mean": -18.9,
+          "n": 8,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 32.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 32.0,
+              "wall_seconds": 13.6
+            },
+            {
+              "counted": 3.2,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 3.2,
+              "wall_seconds": 9.4
+            },
+            {
+              "counted": 31.2,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 31.2,
+              "wall_seconds": 13.4
+            },
+            {
+              "counted": -35.6,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -35.6,
+              "wall_seconds": 3.7
+            },
+            {
+              "counted": 6.8,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 6.8,
+              "wall_seconds": 10.1
+            },
+            {
+              "counted": 72.8,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 72.8,
+              "wall_seconds": 20.1
+            },
+            {
+              "counted": 32.4,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 32.4,
+              "wall_seconds": 13.4
+            },
+            {
+              "counted": -3.6,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -3.6,
+              "wall_seconds": 7.7
+            }
+          ],
+          "high": 44.331347,
+          "low": -9.531347,
+          "mean": 17.4,
+          "n": 8,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -18.4,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -18.4,
+              "wall_seconds": 6.6
+            },
+            {
+              "counted": -2.4,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -2.4,
+              "wall_seconds": 10.5
+            },
+            {
+              "counted": 31.2,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 31.2,
+              "wall_seconds": 14.9
+            },
+            {
+              "counted": -2.4,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -2.4,
+              "wall_seconds": 11.0
+            },
+            {
+              "counted": -10.4,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -10.4,
+              "wall_seconds": 8.0
+            },
+            {
+              "counted": -18.4,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -18.4,
+              "wall_seconds": 6.5
+            },
+            {
+              "counted": 23.2,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 23.2,
+              "wall_seconds": 12.9
+            },
+            {
+              "counted": -10.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -10.4,
+              "wall_seconds": 7.7
+            }
+          ],
+          "high": 14.510403,
+          "low": -16.510403,
+          "mean": -1.0,
+          "n": 8,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 34.4,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 34.4,
+              "wall_seconds": 14.6
+            },
+            {
+              "counted": 54.8,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 54.8,
+              "wall_seconds": 18.3
+            },
+            {
+              "counted": 67.2,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 67.2,
+              "wall_seconds": 19.9
+            },
+            {
+              "counted": 26.4,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 26.4,
+              "wall_seconds": 13.3
+            },
+            {
+              "counted": -32.4,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -32.4,
+              "wall_seconds": 4.9
+            },
+            {
+              "counted": -19.2,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -19.2,
+              "wall_seconds": 6.3
+            },
+            {
+              "counted": 67.2,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 67.2,
+              "wall_seconds": 20.0
+            },
+            {
+              "counted": 20.4,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 20.4,
+              "wall_seconds": 12.9
+            }
+          ],
+          "high": 58.580763,
+          "low": -3.880763,
+          "mean": 27.35,
+          "n": 8,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -228.0,
+              "ended": "baseline",
+              "seed": 0,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -228.0,
+              "wall_seconds": 33.8
+            },
+            {
+              "counted": -12.0,
+              "ended": "baseline",
+              "seed": 1,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -12.0,
+              "wall_seconds": 33.7
+            },
+            {
+              "counted": -156.0,
+              "ended": "baseline",
+              "seed": 2,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -156.0,
+              "wall_seconds": 33.3
+            },
+            {
+              "counted": -60.0,
+              "ended": "baseline",
+              "seed": 3,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -60.0,
+              "wall_seconds": 33.3
+            },
+            {
+              "counted": -84.0,
+              "ended": "baseline",
+              "seed": 4,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -84.0,
+              "wall_seconds": 33.1
+            },
+            {
+              "counted": -36.0,
+              "ended": "baseline",
+              "seed": 5,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -36.0,
+              "wall_seconds": 33.0
+            },
+            {
+              "counted": 12.0,
+              "ended": "baseline",
+              "seed": 6,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": 12.0,
+              "wall_seconds": 33.1
+            },
+            {
+              "counted": -132.0,
+              "ended": "baseline",
+              "seed": 7,
+              "tool_calls": 0,
+              "turns": 0,
+              "usd": null,
+              "value": -132.0,
+              "wall_seconds": 32.2
+            }
+          ],
+          "high": -19.637521,
+          "low": -154.362479,
+          "mean": -87.0,
+          "n": 8,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": null,
+      "usd_known_for": 0
+    },
+    {
+      "agent": "claude-claude-fable-5-2",
+      "ended": {
+        "clock": 2,
+        "end_shift": 19
+      },
+      "episodes": 21,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 21,
+        "high": 106.8,
+        "low": 68.055714,
+        "mean": 88.495238,
+        "tasks": 7
+      },
+      "model": "claude-fable-5-2",
+      "spec": "claude:claude-fable-5-2",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 90.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 47,
+              "turns": 25,
+              "usd": 0.5681939999999999,
+              "value": 90.4,
+              "wall_seconds": 114.4
+            },
+            {
+              "counted": 88.4,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 52,
+              "turns": 33,
+              "usd": 0.7836417999999999,
+              "value": 88.4,
+              "wall_seconds": 153.1
+            },
+            {
+              "counted": 104.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 37,
+              "turns": 22,
+              "usd": 0.398897,
+              "value": 104.4,
+              "wall_seconds": 88.8
+            }
+          ],
+          "high": 116.057958,
+          "low": 72.742042,
+          "mean": 94.4,
+          "n": 3,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 124.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 29,
+              "turns": 22,
+              "usd": 0.3220640000000001,
+              "value": 124.0,
+              "wall_seconds": 83.0
+            },
+            {
+              "counted": 120.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 26,
+              "turns": 13,
+              "usd": 0.26669180000000003,
+              "value": 120.0,
+              "wall_seconds": 61.6
+            },
+            {
+              "counted": 124.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 24,
+              "turns": 20,
+              "usd": 0.334715,
+              "value": 124.0,
+              "wall_seconds": 79.9
+            }
+          ],
+          "high": 128.404,
+          "low": 116.929333,
+          "mean": 122.666667,
+          "n": 3,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 67.6,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 69,
+              "turns": 45,
+              "usd": 0.9538974,
+              "value": 67.6,
+              "wall_seconds": 146.1
+            },
+            {
+              "counted": 71.6,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 56,
+              "turns": 27,
+              "usd": 0.7237202,
+              "value": 71.6,
+              "wall_seconds": 111.1
+            },
+            {
+              "counted": 98.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 44,
+              "turns": 24,
+              "usd": 0.4721573999999999,
+              "value": 98.4,
+              "wall_seconds": 83.7
+            }
+          ],
+          "high": 120.806546,
+          "low": 37.593454,
+          "mean": 79.2,
+          "n": 3,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 122.4,
+              "ended": "clock",
+              "seed": 0,
+              "tool_calls": 32,
+              "turns": 15,
+              "usd": 0.31954420000000006,
+              "value": 122.4,
+              "wall_seconds": 76.3
+            },
+            {
+              "counted": 99.6,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 44,
+              "turns": 29,
+              "usd": 0.40412219999999993,
+              "value": 99.6,
+              "wall_seconds": 96.5
+            },
+            {
+              "counted": 61.2,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 80,
+              "turns": 43,
+              "usd": 1.7486713999999997,
+              "value": 61.2,
+              "wall_seconds": 303.9
+            }
+          ],
+          "high": 171.239581,
+          "low": 17.560419,
+          "mean": 94.4,
+          "n": 3,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -6.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 59,
+              "turns": 30,
+              "usd": 1.2119596,
+              "value": -6.4,
+              "wall_seconds": 216.7
+            },
+            {
+              "counted": 57.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 57,
+              "turns": 33,
+              "usd": 0.9479746,
+              "value": 57.2,
+              "wall_seconds": 170.0
+            },
+            {
+              "counted": 88.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 48,
+              "turns": 30,
+              "usd": 0.5802170000000001,
+              "value": 88.4,
+              "wall_seconds": 113.9
+            }
+          ],
+          "high": 166.428249,
+          "low": -73.628249,
+          "mean": 46.4,
+          "n": 3,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 108.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 34,
+              "turns": 22,
+              "usd": 0.4640682,
+              "value": 108.0,
+              "wall_seconds": 98.2
+            },
+            {
+              "counted": 131.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 22,
+              "turns": 16,
+              "usd": 0.23739719999999995,
+              "value": 131.2,
+              "wall_seconds": 68.4
+            },
+            {
+              "counted": 92.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 35,
+              "turns": 18,
+              "usd": 0.5142876,
+              "value": 92.0,
+              "wall_seconds": 102.1
+            }
+          ],
+          "high": 159.366048,
+          "low": 61.433952,
+          "mean": 110.4,
+          "n": 3,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 48.8,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 56,
+              "turns": 33,
+              "usd": 0.4569244000000002,
+              "value": 48.8,
+              "wall_seconds": 89.0
+            },
+            {
+              "counted": 84.4,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 49,
+              "turns": 26,
+              "usd": 0.5966155999999999,
+              "value": 84.4,
+              "wall_seconds": 117.1
+            },
+            {
+              "counted": 82.8,
+              "ended": "clock",
+              "seed": 2,
+              "tool_calls": 49,
+              "turns": 25,
+              "usd": 0.5159112,
+              "value": 82.8,
+              "wall_seconds": 106.6
+            }
+          ],
+          "high": 121.954352,
+          "low": 22.045648,
+          "mean": 72.0,
+          "n": 3,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": 12.821672,
+      "usd_known_for": 21
+    },
+    {
+      "agent": "claude-claude-haiku-5-5",
+      "ended": {
+        "clock": 2,
+        "end_shift": 19
+      },
+      "episodes": 21,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 21,
+        "high": 89.582381,
+        "low": -13.258571,
+        "mean": 47.733333,
+        "tasks": 7
+      },
+      "model": "claude-haiku-5-5",
+      "spec": "claude:claude-haiku-5-5",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 96.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 47,
+              "turns": 34,
+              "usd": 0.014130750000000004,
+              "value": 96.0,
+              "wall_seconds": 86.8
+            },
+            {
+              "counted": 48.8,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 61,
+              "turns": 43,
+              "usd": 0.021305619999999997,
+              "value": 48.8,
+              "wall_seconds": 100.4
+            },
+            {
+              "counted": 93.6,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 51,
+              "turns": 39,
+              "usd": 0.01799032,
+              "value": 93.6,
+              "wall_seconds": 97.0
+            }
+          ],
+          "high": 145.513317,
+          "low": 13.420016,
+          "mean": 79.466667,
+          "n": 3,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 124.0,
+              "ended": "clock",
+              "seed": 0,
+              "tool_calls": 33,
+              "turns": 26,
+              "usd": 0.007304520000000001,
+              "value": 124.0,
+              "wall_seconds": 58.9
+            },
+            {
+              "counted": 122.4,
+              "ended": "clock",
+              "seed": 1,
+              "tool_calls": 29,
+              "turns": 28,
+              "usd": 0.00761963,
+              "value": 122.4,
+              "wall_seconds": 60.4
+            },
+            {
+              "counted": 72.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 55,
+              "turns": 41,
+              "usd": 0.0186536,
+              "value": 72.0,
+              "wall_seconds": 97.6
+            }
+          ],
+          "high": 179.598089,
+          "low": 32.668578,
+          "mean": 106.133333,
+          "n": 3,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -0.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 60,
+              "turns": 46,
+              "usd": 0.02514886,
+              "value": -0.4,
+              "wall_seconds": 110.5
+            },
+            {
+              "counted": 26.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 59,
+              "turns": 42,
+              "usd": 0.017228800000000002,
+              "value": 26.0,
+              "wall_seconds": 91.8
+            },
+            {
+              "counted": 61.2,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 43,
+              "turns": 31,
+              "usd": 0.01353663,
+              "value": 61.2,
+              "wall_seconds": 74.1
+            }
+          ],
+          "high": 105.710773,
+          "low": -47.844106,
+          "mean": 28.933333,
+          "n": 3,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 98.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 34,
+              "turns": 26,
+              "usd": 0.00687368,
+              "value": 98.4,
+              "wall_seconds": 54.9
+            },
+            {
+              "counted": 20.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 75,
+              "turns": 53,
+              "usd": 0.02954092000000001,
+              "value": 20.0,
+              "wall_seconds": 138.6
+            },
+            {
+              "counted": 52.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 62,
+              "turns": 44,
+              "usd": 0.01430884,
+              "value": 52.0,
+              "wall_seconds": 70.9
+            }
+          ],
+          "high": 154.732095,
+          "low": -41.132095,
+          "mean": 56.8,
+          "n": 3,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 52.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 68,
+              "turns": 60,
+              "usd": 0.02964328,
+              "value": 52.4,
+              "wall_seconds": 137.2
+            },
+            {
+              "counted": 20.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 64,
+              "turns": 47,
+              "usd": 0.026208340000000007,
+              "value": 20.0,
+              "wall_seconds": 122.3
+            },
+            {
+              "counted": 96.8,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 52,
+              "turns": 36,
+              "usd": 0.01349076,
+              "value": 96.8,
+              "wall_seconds": 80.3
+            }
+          ],
+          "high": 152.185978,
+          "low": -39.385978,
+          "mean": 56.4,
+          "n": 3,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 72.8,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 38,
+              "turns": 28,
+              "usd": 0.00974421,
+              "value": 72.8,
+              "wall_seconds": 62.8
+            },
+            {
+              "counted": 131.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 27,
+              "turns": 22,
+              "usd": 0.005951540000000001,
+              "value": 131.2,
+              "wall_seconds": 52.2
+            },
+            {
+              "counted": 112.8,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 32,
+              "turns": 29,
+              "usd": 0.01035893,
+              "value": 112.8,
+              "wall_seconds": 76.3
+            }
+          ],
+          "high": 179.778195,
+          "low": 31.421805,
+          "mean": 105.6,
+          "n": 3,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -221.6,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 34,
+              "turns": 26,
+              "usd": 0.0111415,
+              "value": -221.6,
+              "wall_seconds": 82.6
+            },
+            {
+              "counted": 68.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 56,
+              "turns": 40,
+              "usd": 0.01802682,
+              "value": 68.0,
+              "wall_seconds": 108.9
+            },
+            {
+              "counted": -144.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 9,
+              "turns": 9,
+              "usd": 0.00190566,
+              "value": -144.0,
+              "wall_seconds": 36.5
+            }
+          ],
+          "high": 273.221439,
+          "low": -471.621439,
+          "mean": -99.2,
+          "n": 3,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": 0.320113,
+      "usd_known_for": 21
+    },
+    {
+      "agent": "claude-claude-opus-5-5",
+      "ended": {
+        "clock": 4,
+        "end_shift": 17
+      },
+      "episodes": 21,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 21,
+        "high": 104.8,
+        "low": 68.47619,
+        "mean": 87.428571,
+        "tasks": 7
+      },
+      "model": "claude-opus-5-5",
+      "spec": "claude:claude-opus-5-5",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 106.4,
+              "ended": "clock",
+              "seed": 0,
+              "tool_calls": 40,
+              "turns": 30,
+              "usd": 0.25697939999999997,
+              "value": 106.4,
+              "wall_seconds": 89.8
+            },
+            {
+              "counted": 81.6,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 57,
+              "turns": 34,
+              "usd": 0.389584,
+              "value": 81.6,
+              "wall_seconds": 118.4
+            },
+            {
+              "counted": 95.6,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 59,
+              "turns": 35,
+              "usd": 0.3279114,
+              "value": 95.6,
+              "wall_seconds": 98.7
+            }
+          ],
+          "high": 125.424491,
+          "low": 63.642175,
+          "mean": 94.533333,
+          "n": 3,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 116.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 35,
+              "turns": 24,
+              "usd": 0.23630039999999997,
+              "value": 116.0,
+              "wall_seconds": 83.7
+            },
+            {
+              "counted": 124.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 28,
+              "turns": 18,
+              "usd": 0.1682314,
+              "value": 124.0,
+              "wall_seconds": 62.3
+            },
+            {
+              "counted": 114.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 30,
+              "turns": 21,
+              "usd": 0.2438038,
+              "value": 114.4,
+              "wall_seconds": 84.9
+            }
+          ],
+          "high": 130.910981,
+          "low": 105.355685,
+          "mean": 118.133333,
+          "n": 3,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 38.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 78,
+              "turns": 57,
+              "usd": 0.6128194000000001,
+              "value": 38.0,
+              "wall_seconds": 133.7
+            },
+            {
+              "counted": 85.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 57,
+              "turns": 35,
+              "usd": 0.35643080000000005,
+              "value": 85.2,
+              "wall_seconds": 93.7
+            },
+            {
+              "counted": 94.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 50,
+              "turns": 29,
+              "usd": 0.33143859999999997,
+              "value": 94.4,
+              "wall_seconds": 84.3
+            }
+          ],
+          "high": 147.705538,
+          "low": -2.638871,
+          "mean": 72.533333,
+          "n": 3,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 84.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 47,
+              "turns": 29,
+              "usd": 0.2743282,
+              "value": 84.4,
+              "wall_seconds": 88.5
+            },
+            {
+              "counted": 83.6,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 60,
+              "turns": 46,
+              "usd": 0.3332142,
+              "value": 83.6,
+              "wall_seconds": 90.3
+            },
+            {
+              "counted": 82.8,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 55,
+              "turns": 41,
+              "usd": 0.4058293999999999,
+              "value": 82.8,
+              "wall_seconds": 117.9
+            }
+          ],
+          "high": 85.587471,
+          "low": 81.612529,
+          "mean": 83.6,
+          "n": 3,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 10.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 69,
+              "turns": 45,
+              "usd": 0.5354642000000001,
+              "value": 10.4,
+              "wall_seconds": 135.9
+            },
+            {
+              "counted": 51.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 47,
+              "turns": 27,
+              "usd": 0.32823259999999993,
+              "value": 51.2,
+              "wall_seconds": 102.5
+            },
+            {
+              "counted": 90.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 47,
+              "turns": 31,
+              "usd": 0.3153768000000001,
+              "value": 90.0,
+              "wall_seconds": 97.2
+            }
+          ],
+          "high": 149.420397,
+          "low": -48.35373,
+          "mean": 50.533333,
+          "n": 3,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 106.4,
+              "ended": "clock",
+              "seed": 0,
+              "tool_calls": 37,
+              "turns": 31,
+              "usd": 0.2513446,
+              "value": 106.4,
+              "wall_seconds": 84.1
+            },
+            {
+              "counted": 118.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 26,
+              "turns": 20,
+              "usd": 0.1830788,
+              "value": 118.0,
+              "wall_seconds": 68.6
+            },
+            {
+              "counted": 122.4,
+              "ended": "clock",
+              "seed": 2,
+              "tool_calls": 31,
+              "turns": 22,
+              "usd": 0.2209076,
+              "value": 122.4,
+              "wall_seconds": 84.0
+            }
+          ],
+          "high": 136.134524,
+          "low": 95.065476,
+          "mean": 115.6,
+          "n": 3,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 51.6,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 75,
+              "turns": 40,
+              "usd": 0.4427868000000001,
+              "value": 51.6,
+              "wall_seconds": 101.2
+            },
+            {
+              "counted": 98.0,
+              "ended": "clock",
+              "seed": 1,
+              "tool_calls": 44,
+              "turns": 22,
+              "usd": 0.2460302,
+              "value": 98.0,
+              "wall_seconds": 81.3
+            },
+            {
+              "counted": 81.6,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 55,
+              "turns": 30,
+              "usd": 0.3078079999999999,
+              "value": 81.6,
+              "wall_seconds": 86.8
+            }
+          ],
+          "high": 135.522745,
+          "low": 18.610588,
+          "mean": 77.066667,
+          "n": 3,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": 6.767901,
+      "usd_known_for": 21
+    },
+    {
+      "agent": "claude-claude-sonnet-5-5",
+      "ended": {
+        "clock": 3,
+        "end_shift": 18
+      },
+      "episodes": 21,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 21,
+        "high": 91.448095,
+        "low": -28.476667,
+        "mean": 38.87619,
+        "tasks": 7
+      },
+      "model": "claude-sonnet-5-5",
+      "spec": "claude:claude-sonnet-5-5",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 90.8,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 29,
+              "turns": 18,
+              "usd": 0.08614859999999999,
+              "value": 90.8,
+              "wall_seconds": 79.8
+            },
+            {
+              "counted": 38.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 23,
+              "turns": 22,
+              "usd": 0.0718507,
+              "value": 38.0,
+              "wall_seconds": 67.4
+            },
+            {
+              "counted": 73.6,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 25,
+              "turns": 22,
+              "usd": 0.08101599999999999,
+              "value": 73.6,
+              "wall_seconds": 84.0
+            }
+          ],
+          "high": 134.367516,
+          "low": 0.565817,
+          "mean": 67.466667,
+          "n": 3,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 136.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 22,
+              "turns": 22,
+              "usd": 0.05729900000000001,
+              "value": 136.0,
+              "wall_seconds": 46.9
+            },
+            {
+              "counted": 140.0,
+              "ended": "clock",
+              "seed": 1,
+              "tool_calls": 18,
+              "turns": 17,
+              "usd": 0.04875539999999999,
+              "value": 140.0,
+              "wall_seconds": 44.3
+            },
+            {
+              "counted": 122.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 24,
+              "turns": 19,
+              "usd": 0.06333559999999999,
+              "value": 122.4,
+              "wall_seconds": 46.5
+            }
+          ],
+          "high": 155.720629,
+          "low": 109.879371,
+          "mean": 132.8,
+          "n": 3,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -42.8,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 30,
+              "turns": 24,
+              "usd": 0.1295703,
+              "value": -42.8,
+              "wall_seconds": 53.9
+            },
+            {
+              "counted": 24.8,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 33,
+              "turns": 25,
+              "usd": 0.1079428,
+              "value": 24.8,
+              "wall_seconds": 49.0
+            },
+            {
+              "counted": 24.8,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 17,
+              "turns": 17,
+              "usd": 0.0672238,
+              "value": 24.8,
+              "wall_seconds": 42.2
+            }
+          ],
+          "high": 99.2276,
+          "low": -94.694267,
+          "mean": 2.266667,
+          "n": 3,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 88.8,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 21,
+              "turns": 18,
+              "usd": 0.0518956,
+              "value": 88.8,
+              "wall_seconds": 40.3
+            },
+            {
+              "counted": -1.6,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 47,
+              "turns": 26,
+              "usd": 0.1115455,
+              "value": -1.6,
+              "wall_seconds": 54.6
+            },
+            {
+              "counted": 70.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 24,
+              "turns": 21,
+              "usd": 0.0601341,
+              "value": 70.4,
+              "wall_seconds": 41.1
+            }
+          ],
+          "high": 171.222662,
+          "low": -66.155995,
+          "mean": 52.533333,
+          "n": 3,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 11.2,
+              "ended": "clock",
+              "seed": 0,
+              "tool_calls": 35,
+              "turns": 31,
+              "usd": 0.14136139999999997,
+              "value": 11.2,
+              "wall_seconds": 74.7
+            },
+            {
+              "counted": 43.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 25,
+              "turns": 16,
+              "usd": 0.0663169,
+              "value": 43.2,
+              "wall_seconds": 42.9
+            },
+            {
+              "counted": 72.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 55,
+              "turns": 34,
+              "usd": 0.1569005,
+              "value": 72.0,
+              "wall_seconds": 67.8
+            }
+          ],
+          "high": 117.692075,
+          "low": -33.425408,
+          "mean": 42.133333,
+          "n": 3,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 69.2,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 28,
+              "turns": 21,
+              "usd": 0.0736547,
+              "value": 69.2,
+              "wall_seconds": 44.3
+            },
+            {
+              "counted": 128.4,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 23,
+              "turns": 17,
+              "usd": 0.051339,
+              "value": 128.4,
+              "wall_seconds": 42.9
+            },
+            {
+              "counted": 111.2,
+              "ended": "clock",
+              "seed": 2,
+              "tool_calls": 33,
+              "turns": 21,
+              "usd": 0.0841352,
+              "value": 111.2,
+              "wall_seconds": 53.3
+            }
+          ],
+          "high": 178.590032,
+          "low": 27.276635,
+          "mean": 102.933333,
+          "n": 3,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -232.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 3,
+              "turns": 4,
+              "usd": 0.0075884,
+              "value": -232.0,
+              "wall_seconds": 34.6
+            },
+            {
+              "counted": 8.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 4,
+              "turns": 5,
+              "usd": 0.009556,
+              "value": 8.0,
+              "wall_seconds": 35.8
+            },
+            {
+              "counted": -160.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 4,
+              "turns": 5,
+              "usd": 0.0090828,
+              "value": -160.0,
+              "wall_seconds": 36.0
+            }
+          ],
+          "high": 177.967205,
+          "low": -433.967205,
+          "mean": -128.0,
+          "n": 3,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": 1.536652,
+      "usd_known_for": 21
+    },
+    {
+      "agent": "codex-gpt-6-2-sol",
+      "ended": {
+        "clock": 2,
+        "end_shift": 19
+      },
+      "episodes": 21,
+      "harness": "errata-inference factory 0.1.0",
+      "headline": {
+        "episodes": 21,
+        "high": 110.552857,
+        "low": 69.180476,
+        "mean": 91.714286,
+        "tasks": 7
+      },
+      "model": "gpt-6.2-sol",
+      "spec": "codex:gpt-6.2-sol",
+      "tasks": [
+        {
+          "episodes": [
+            {
+              "counted": 114.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 33,
+              "turns": 34,
+              "usd": null,
+              "value": 114.4,
+              "wall_seconds": 70.6
+            },
+            {
+              "counted": 45.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 44,
+              "turns": 44,
+              "usd": null,
+              "value": 45.2,
+              "wall_seconds": 74.9
+            },
+            {
+              "counted": 104.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 38,
+              "turns": 38,
+              "usd": null,
+              "value": 104.4,
+              "wall_seconds": 80.0
+            }
+          ],
+          "high": 180.918234,
+          "low": -4.918234,
+          "mean": 88.0,
+          "n": 3,
+          "task": "operate-dead-beam"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 120.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 26,
+              "turns": 26,
+              "usd": null,
+              "value": 120.0,
+              "wall_seconds": 58.6
+            },
+            {
+              "counted": 132.0,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 18,
+              "turns": 19,
+              "usd": null,
+              "value": 132.0,
+              "wall_seconds": 56.1
+            },
+            {
+              "counted": 120.0,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 25,
+              "turns": 25,
+              "usd": null,
+              "value": 120.0,
+              "wall_seconds": 57.4
+            }
+          ],
+          "high": 141.212,
+          "low": 106.788,
+          "mean": 124.0,
+          "n": 3,
+          "task": "operate-drift"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 70.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 60,
+              "turns": 60,
+              "usd": null,
+              "value": 70.4,
+              "wall_seconds": 103.3
+            },
+            {
+              "counted": 101.6,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 44,
+              "turns": 44,
+              "usd": null,
+              "value": 101.6,
+              "wall_seconds": 102.6
+            },
+            {
+              "counted": 97.2,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 43,
+              "turns": 43,
+              "usd": null,
+              "value": 97.2,
+              "wall_seconds": 87.9
+            }
+          ],
+          "high": 131.686541,
+          "low": 47.780125,
+          "mean": 89.733333,
+          "n": 3,
+          "task": "operate-everything"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 122.4,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 26,
+              "turns": 26,
+              "usd": null,
+              "value": 122.4,
+              "wall_seconds": 79.9
+            },
+            {
+              "counted": 107.6,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 40,
+              "turns": 40,
+              "usd": null,
+              "value": 107.6,
+              "wall_seconds": 124.4
+            },
+            {
+              "counted": 74.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 31,
+              "turns": 31,
+              "usd": null,
+              "value": 74.4,
+              "wall_seconds": 134.4
+            }
+          ],
+          "high": 162.533566,
+          "low": 40.399767,
+          "mean": 101.466667,
+          "n": 3,
+          "task": "operate-feeders"
+        },
+        {
+          "episodes": [
+            {
+              "counted": -10.0,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 74,
+              "turns": 74,
+              "usd": null,
+              "value": -10.0,
+              "wall_seconds": 154.2
+            },
+            {
+              "counted": 51.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 58,
+              "turns": 58,
+              "usd": null,
+              "value": 51.2,
+              "wall_seconds": 106.9
+            },
+            {
+              "counted": 99.6,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 41,
+              "turns": 41,
+              "usd": null,
+              "value": 99.6,
+              "wall_seconds": 90.9
+            }
+          ],
+          "high": 183.384201,
+          "low": -89.517534,
+          "mean": 46.933333,
+          "n": 3,
+          "task": "operate-grip"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 99.6,
+              "ended": "clock",
+              "seed": 0,
+              "tool_calls": 42,
+              "turns": 42,
+              "usd": null,
+              "value": 99.6,
+              "wall_seconds": 93.3
+            },
+            {
+              "counted": 131.2,
+              "ended": "end_shift",
+              "seed": 1,
+              "tool_calls": 19,
+              "turns": 19,
+              "usd": null,
+              "value": 131.2,
+              "wall_seconds": 54.2
+            },
+            {
+              "counted": 126.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 22,
+              "turns": 22,
+              "usd": null,
+              "value": 126.4,
+              "wall_seconds": 52.3
+            }
+          ],
+          "high": 161.371477,
+          "low": 76.761857,
+          "mean": 119.066667,
+          "n": 3,
+          "task": "operate-handover"
+        },
+        {
+          "episodes": [
+            {
+              "counted": 61.6,
+              "ended": "end_shift",
+              "seed": 0,
+              "tool_calls": 61,
+              "turns": 61,
+              "usd": null,
+              "value": 61.6,
+              "wall_seconds": 115.5
+            },
+            {
+              "counted": 92.4,
+              "ended": "clock",
+              "seed": 1,
+              "tool_calls": 45,
+              "turns": 45,
+              "usd": null,
+              "value": 92.4,
+              "wall_seconds": 96.4
+            },
+            {
+              "counted": 64.4,
+              "ended": "end_shift",
+              "seed": 2,
+              "tool_calls": 48,
+              "turns": 48,
+              "usd": null,
+              "value": 64.4,
+              "wall_seconds": 98.4
+            }
+          ],
+          "high": 115.11259,
+          "low": 30.48741,
+          "mean": 72.8,
+          "n": 3,
+          "task": "operate-wrong-lot"
+        }
+      ],
+      "usd": null,
+      "usd_known_for": 0
+    }
+  ],
+  "benchmark": "FactoryFactory",
+  "errored": [],
+  "errors_count_as_zero": true,
+  "field": {
+    "asked_for": "score",
+    "found_as": {
+      "score": 385
+    }
+  },
+  "harness": "factoryfactory 0.1.0",
+  "method": {
+    "errors": "An episode that ended on an error counts as zero.",
+    "headline": "For an agent: the mean over tasks of the task means. Its 95% interval is the 2.5th and 97.5th centiles of that figure over 10000 resamples that draw the tasks again with replacement and, within each task drawn, its seeds; with one task it says nothing of how tasks differ.",
+    "paired": "For two agents: on the episodes both ran (the same task, seed and salt), the first's number less the second's, averaged over seeds within a task and then over tasks, with an interval by the same bootstrap over the differences.",
+    "resamples": 10000,
+    "seed": 0,
+    "task": "For an agent and a task: the mean over seeds of the episodes' numbers, with the 95% interval for that mean by Student's t (none with one seed).",
+    "unfinished": "An episode with no agent.json is in no mean."
+  },
+  "paired": [
+    {
+      "a": "baseline-noop",
+      "a_higher": 0,
+      "b": "baseline-oracle",
+      "b_higher": 56,
+      "equal": 0,
+      "high": -123.770893,
+      "low": -143.621429,
+      "mean_a_minus_b": -135.55,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 24,
+      "b": "baseline-random",
+      "b_higher": 12,
+      "equal": 20,
+      "high": 12.885893,
+      "low": 1.649821,
+      "mean_a_minus_b": 7.071429,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 3,
+      "b": "baseline-reference",
+      "b_higher": 53,
+      "equal": 0,
+      "high": -48.41375,
+      "low": -94.921607,
+      "mean_a_minus_b": -76.0,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 34,
+      "b": "baseline-stock",
+      "b_higher": 22,
+      "equal": 0,
+      "high": 42.843214,
+      "low": -15.914464,
+      "mean_a_minus_b": 10.592857,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 1,
+      "b": "claude-claude-fable-5-2",
+      "b_higher": 20,
+      "equal": 0,
+      "high": -67.618571,
+      "low": -106.743333,
+      "mean_a_minus_b": -88.780952,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 2,
+      "b": "claude-claude-haiku-5-5",
+      "b_higher": 19,
+      "equal": 0,
+      "high": 12.706667,
+      "low": -90.442857,
+      "mean_a_minus_b": -48.019048,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 0,
+      "b": "claude-claude-opus-5-5",
+      "b_higher": 21,
+      "equal": 0,
+      "high": -68.114286,
+      "low": -105.447619,
+      "mean_a_minus_b": -87.714286,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 4,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 17,
+      "equal": 0,
+      "high": 30.077619,
+      "low": -91.448571,
+      "mean_a_minus_b": -39.161905,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-noop",
+      "a_higher": 1,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 20,
+      "equal": 0,
+      "high": -69.104286,
+      "low": -111.771905,
+      "mean_a_minus_b": -92.0,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 56,
+      "b": "baseline-random",
+      "b_higher": 0,
+      "equal": 0,
+      "high": 153.4,
+      "low": 127.9925,
+      "mean_a_minus_b": 142.621429,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 55,
+      "b": "baseline-reference",
+      "b_higher": 1,
+      "equal": 0,
+      "high": 86.529107,
+      "low": 44.306964,
+      "mean_a_minus_b": 59.55,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 56,
+      "b": "baseline-stock",
+      "b_higher": 0,
+      "equal": 0,
+      "high": 179.929286,
+      "low": 118.142857,
+      "mean_a_minus_b": 146.142857,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 21,
+      "b": "claude-claude-fable-5-2",
+      "b_higher": 0,
+      "equal": 0,
+      "high": 61.085714,
+      "low": 35.904762,
+      "mean_a_minus_b": 48.171429,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 21,
+      "b": "claude-claude-haiku-5-5",
+      "b_higher": 0,
+      "equal": 0,
+      "high": 149.638571,
+      "low": 49.90381,
+      "mean_a_minus_b": 88.933333,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 21,
+      "b": "claude-claude-opus-5-5",
+      "b_higher": 0,
+      "equal": 0,
+      "high": 60.819524,
+      "low": 38.247619,
+      "mean_a_minus_b": 49.238095,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 21,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 0,
+      "equal": 0,
+      "high": 162.990952,
+      "low": 48.247143,
+      "mean_a_minus_b": 97.790476,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-oracle",
+      "a_higher": 21,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 0,
+      "equal": 0,
+      "high": 59.180952,
+      "low": 32.152381,
+      "mean_a_minus_b": 44.952381,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-random",
+      "a_higher": 3,
+      "b": "baseline-reference",
+      "b_higher": 53,
+      "equal": 0,
+      "high": -55.014107,
+      "low": -103.792857,
+      "mean_a_minus_b": -83.071429,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-random",
+      "a_higher": 29,
+      "b": "baseline-stock",
+      "b_higher": 27,
+      "equal": 0,
+      "high": 33.721786,
+      "low": -22.250179,
+      "mean_a_minus_b": 3.521429,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-random",
+      "a_higher": 1,
+      "b": "claude-claude-fable-5-2",
+      "b_higher": 20,
+      "equal": 0,
+      "high": -70.19,
+      "low": -120.838095,
+      "mean_a_minus_b": -95.866667,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-random",
+      "a_higher": 2,
+      "b": "claude-claude-haiku-5-5",
+      "b_higher": 19,
+      "equal": 0,
+      "high": 2.447143,
+      "low": -97.41,
+      "mean_a_minus_b": -55.104762,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-random",
+      "a_higher": 0,
+      "b": "claude-claude-opus-5-5",
+      "b_higher": 21,
+      "equal": 0,
+      "high": -70.32381,
+      "low": -119.105238,
+      "mean_a_minus_b": -94.8,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-random",
+      "a_higher": 3,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 18,
+      "equal": 0,
+      "high": 18.228571,
+      "low": -100.819524,
+      "mean_a_minus_b": -46.247619,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-random",
+      "a_higher": 1,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 20,
+      "equal": 0,
+      "high": -72.131905,
+      "low": -124.190476,
+      "mean_a_minus_b": -99.085714,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-reference",
+      "a_higher": 54,
+      "b": "baseline-stock",
+      "b_higher": 2,
+      "equal": 0,
+      "high": 124.165,
+      "low": 52.935357,
+      "mean_a_minus_b": 86.592857,
+      "pairs": 56,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-reference",
+      "a_higher": 11,
+      "b": "claude-claude-fable-5-2",
+      "b_higher": 10,
+      "equal": 0,
+      "high": 10.666667,
+      "low": -30.363333,
+      "mean_a_minus_b": -4.666667,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-reference",
+      "a_higher": 15,
+      "b": "claude-claude-haiku-5-5",
+      "b_higher": 5,
+      "equal": 1,
+      "high": 96.269524,
+      "low": -6.667143,
+      "mean_a_minus_b": 36.095238,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-reference",
+      "a_higher": 10,
+      "b": "claude-claude-opus-5-5",
+      "b_higher": 10,
+      "equal": 1,
+      "high": 9.695238,
+      "low": -27.429524,
+      "mean_a_minus_b": -3.6,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-reference",
+      "a_higher": 17,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 4,
+      "equal": 0,
+      "high": 112.89619,
+      "low": -10.838571,
+      "mean_a_minus_b": 44.952381,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-reference",
+      "a_higher": 7,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 13,
+      "equal": 1,
+      "high": 8.228571,
+      "low": -33.54619,
+      "mean_a_minus_b": -7.885714,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-stock",
+      "a_higher": 0,
+      "b": "claude-claude-fable-5-2",
+      "b_higher": 21,
+      "equal": 0,
+      "high": -62.361905,
+      "low": -141.600476,
+      "mean_a_minus_b": -96.457143,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-stock",
+      "a_higher": 0,
+      "b": "claude-claude-haiku-5-5",
+      "b_higher": 21,
+      "equal": 0,
+      "high": -37.712857,
+      "low": -74.572381,
+      "mean_a_minus_b": -55.695238,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-stock",
+      "a_higher": 0,
+      "b": "claude-claude-opus-5-5",
+      "b_higher": 21,
+      "equal": 0,
+      "high": -62.037143,
+      "low": -142.819524,
+      "mean_a_minus_b": -95.390476,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-stock",
+      "a_higher": 4,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 17,
+      "equal": 0,
+      "high": -22.952381,
+      "low": -74.07619,
+      "mean_a_minus_b": -46.838095,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "baseline-stock",
+      "a_higher": 0,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 21,
+      "equal": 0,
+      "high": -66.799524,
+      "low": -142.440476,
+      "mean_a_minus_b": -99.67619,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-fable-5-2",
+      "a_higher": 14,
+      "b": "claude-claude-haiku-5-5",
+      "b_higher": 5,
+      "equal": 2,
+      "high": 93.258095,
+      "low": 5.238095,
+      "mean_a_minus_b": 40.761905,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-fable-5-2",
+      "a_higher": 12,
+      "b": "claude-claude-opus-5-5",
+      "b_higher": 9,
+      "equal": 0,
+      "high": 9.428571,
+      "low": -6.342857,
+      "mean_a_minus_b": 1.066667,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-fable-5-2",
+      "a_higher": 15,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 6,
+      "equal": 0,
+      "high": 111.524286,
+      "low": 7.561429,
+      "mean_a_minus_b": 49.619048,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-fable-5-2",
+      "a_higher": 8,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 10,
+      "equal": 3,
+      "high": 5.009524,
+      "low": -10.628571,
+      "mean_a_minus_b": -3.219048,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-haiku-5-5",
+      "a_higher": 5,
+      "b": "claude-claude-opus-5-5",
+      "b_higher": 16,
+      "equal": 0,
+      "high": -6.114286,
+      "low": -94.190952,
+      "mean_a_minus_b": -39.695238,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-haiku-5-5",
+      "a_higher": 16,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 5,
+      "equal": 0,
+      "high": 23.066667,
+      "low": -6.32381,
+      "mean_a_minus_b": 8.857143,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-haiku-5-5",
+      "a_higher": 3,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 17,
+      "equal": 1,
+      "high": -7.370952,
+      "low": -98.630476,
+      "mean_a_minus_b": -43.980952,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-opus-5-5",
+      "a_higher": 15,
+      "b": "claude-claude-sonnet-5-5",
+      "b_higher": 6,
+      "equal": 0,
+      "high": 109.161905,
+      "low": 7.046667,
+      "mean_a_minus_b": 48.552381,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-opus-5-5",
+      "a_higher": 6,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 14,
+      "equal": 1,
+      "high": 4.647619,
+      "low": -13.371429,
+      "mean_a_minus_b": -4.285714,
+      "pairs": 21,
+      "tasks": 7
+    },
+    {
+      "a": "claude-claude-sonnet-5-5",
+      "a_higher": 4,
+      "b": "codex-gpt-6-2-sol",
+      "b_higher": 17,
+      "equal": 0,
+      "high": -10.399524,
+      "low": -112.42,
+      "mean_a_minus_b": -52.838095,
+      "pairs": 21,
+      "tasks": 7
+    }
+  ],
+  "unfinished": [],
+  "warnings": []
+}

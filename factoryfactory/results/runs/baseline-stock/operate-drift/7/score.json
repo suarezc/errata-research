@@ -1,0 +1,104 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 979.4,
+  "cycles_started": 5,
+  "drift": {
+    "by_mm": [
+      -3.02,
+      3.31
+    ],
+    "station": "base_in"
+  },
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "4": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 1,
+      "when": 0.5821752518926533
+    }
+  },
+  "good": 0,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 5,
+  "percent": -30.7,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": -12.0,
+  "score": -48.0,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 5,
+    "peg-12": 5
+  },
+  "shift_s": 900.0,
+  "shipped": [],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 9.7,
+      "at_step": 0,
+      "cycle": 0,
+      "during": "lift base-40 from base_in",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 202.9,
+      "at_step": 0,
+      "cycle": 1,
+      "during": "down to base-40 in base_in",
+      "stopped": "the arm was held up"
+    },
+    {
+      "at_s": 397.6,
+      "at_step": 0,
+      "cycle": 2,
+      "during": "lift base-40 from base_in",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 592.3,
+      "at_step": 0,
+      "cycle": 3,
+      "during": "lift base-40 from base_in",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 794.4,
+      "at_step": 1,
+      "cycle": 4,
+      "during": "over fixture with peg-12",
+      "jaw_mm": 54.1,
+      "stopped": "nothing in the jaw"
+    }
+  ],
+  "task": "operate-drift",
+  "tool_calls": 10
+}

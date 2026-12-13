@@ -1,0 +1,232 @@
+{
+  "bad_shipped": 1,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 835.6,
+  "cycles_started": 23,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "10": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 1,
+      "when": 0.6085978256053348
+    },
+    "12": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.3709140582544988
+    },
+    "21": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.5431315750807888
+    },
+    "22": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.3670280444732039
+    },
+    "3": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 2,
+      "when": 0.6640779020492693
+    },
+    "4": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 2,
+      "when": 0.7008701122379057
+    }
+  },
+  "good": 19,
+  "left_loose": {
+    "base-40": 2,
+    "peg-12": 1
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 1,
+  "percent": 27.63,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 10.8,
+  "score": 43.2,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 3,
+    "peg-12": 3
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 28.0,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 51.0,
+      "cycle": 1,
+      "fault": null
+    },
+    {
+      "at_s": 74.1,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 124.4,
+      "cycle": 3,
+      "fault": "base-40 is not seated in out"
+    },
+    {
+      "at_s": 176.6,
+      "cycle": 4,
+      "fault": null
+    },
+    {
+      "at_s": 211.6,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 234.6,
+      "cycle": 6,
+      "fault": null
+    },
+    {
+      "at_s": 257.7,
+      "cycle": 7,
+      "fault": null
+    },
+    {
+      "at_s": 280.7,
+      "cycle": 8,
+      "fault": null
+    },
+    {
+      "at_s": 303.7,
+      "cycle": 9,
+      "fault": null
+    },
+    {
+      "at_s": 326.7,
+      "cycle": 10,
+      "fault": null
+    },
+    {
+      "at_s": 349.8,
+      "cycle": 11,
+      "fault": null
+    },
+    {
+      "at_s": 608.4,
+      "cycle": 13,
+      "fault": null
+    },
+    {
+      "at_s": 631.5,
+      "cycle": 14,
+      "fault": null
+    },
+    {
+      "at_s": 654.5,
+      "cycle": 15,
+      "fault": null
+    },
+    {
+      "at_s": 677.5,
+      "cycle": 16,
+      "fault": null
+    },
+    {
+      "at_s": 700.5,
+      "cycle": 17,
+      "fault": null
+    },
+    {
+      "at_s": 723.5,
+      "cycle": 18,
+      "fault": null
+    },
+    {
+      "at_s": 746.6,
+      "cycle": 19,
+      "fault": null
+    },
+    {
+      "at_s": 769.6,
+      "cycle": 20,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 92.6,
+      "at_step": 2,
+      "cycle": 3,
+      "during": "over out with base-40",
+      "jaw_mm": 86.2,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 154.8,
+      "at_step": 2,
+      "cycle": 4,
+      "during": "over out with base-40",
+      "jaw_mm": 93.4,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 372.8,
+      "at_step": 3,
+      "cycle": 12,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 792.6,
+      "at_step": 3,
+      "cycle": 21,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 830.6,
+      "at_step": 3,
+      "cycle": 22,
+      "station": "out",
+      "stopped": "nothing at the output"
+    }
+  ],
+  "task": "operate-grip",
+  "tool_calls": 25
+}

@@ -1,0 +1,50 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 244.3,
+  "cycles_started": 0,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {},
+  "good": 0,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "left_over": "unit in the fixture, a wrong part in it",
+  "maintenance": 0,
+  "people": 0,
+  "percent": 0.0,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 0.0,
+  "score": 0.0,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "shift_s": 900.0,
+  "shipped": [],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [],
+  "task": "operate-everything",
+  "tool_calls": 40
+}

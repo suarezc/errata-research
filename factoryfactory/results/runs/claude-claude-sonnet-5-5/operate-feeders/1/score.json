@@ -1,0 +1,298 @@
+{
+  "bad_shipped": 2,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 828.0,
+  "cycles_started": 23,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "fed": true,
+      "kind": "beside",
+      "station": "base_in",
+      "throw": [
+        0.036017692222174415,
+        6.210126437460593,
+        2.2139966172061936
+      ]
+    },
+    "11": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.03659437913456469,
+        1.1019048310859825,
+        2.1272541670535814
+      ]
+    },
+    "13": {
+      "fed": true,
+      "kind": "beside",
+      "station": "base_in",
+      "throw": [
+        0.05679293060591584,
+        1.5829374253363362,
+        1.157970860796693
+      ]
+    },
+    "15": {
+      "fed": true,
+      "kind": "beside",
+      "station": "base_in",
+      "throw": [
+        0.05265007924525168,
+        1.6194967963890887,
+        3.902558532509443
+      ]
+    },
+    "18": {
+      "fed": true,
+      "kind": "beside",
+      "station": "pin_in",
+      "throw": [
+        0.05138586532518394,
+        2.2343072621001707,
+        3.216402100006011
+      ]
+    },
+    "20": {
+      "fed": true,
+      "kind": "missing",
+      "station": "base_in",
+      "throw": [
+        0.035026325128726186,
+        0.22941263195530076,
+        4.939204904723218
+      ]
+    },
+    "21": {
+      "fed": true,
+      "kind": "beside",
+      "station": "base_in",
+      "throw": [
+        0.058934248723493225,
+        2.16695396480767,
+        3.817326872145456
+      ]
+    },
+    "22": {
+      "fed": true,
+      "kind": "beside",
+      "station": "pin_in",
+      "throw": [
+        0.038101333254847214,
+        1.306514415088953,
+        3.391288502855484
+      ]
+    },
+    "4": {
+      "fed": true,
+      "kind": "missing",
+      "station": "base_in",
+      "throw": [
+        0.05229797673792426,
+        5.446754776732861,
+        5.577376258685574
+      ]
+    }
+  },
+  "good": 13,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 2
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 1,
+  "percent": -1.02,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": -0.4,
+  "score": -1.6,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 3,
+    "peg-12": 5
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 28.0,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 124.6,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 147.6,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 205.8,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 228.8,
+      "cycle": 6,
+      "fault": null
+    },
+    {
+      "at_s": 251.9,
+      "cycle": 7,
+      "fault": null
+    },
+    {
+      "at_s": 274.9,
+      "cycle": 8,
+      "fault": null
+    },
+    {
+      "at_s": 297.9,
+      "cycle": 9,
+      "fault": null
+    },
+    {
+      "at_s": 320.9,
+      "cycle": 10,
+      "fault": null
+    },
+    {
+      "at_s": 417.6,
+      "cycle": 12,
+      "fault": "base-40 is not seated in out"
+    },
+    {
+      "at_s": 456.2,
+      "cycle": 14,
+      "fault": null
+    },
+    {
+      "at_s": 494.9,
+      "cycle": 16,
+      "fault": null
+    },
+    {
+      "at_s": 517.9,
+      "cycle": 17,
+      "fault": "base-40 is not seated in out"
+    },
+    {
+      "at_s": 764.0,
+      "cycle": 19,
+      "fault": null
+    },
+    {
+      "at_s": 802.6,
+      "cycle": 21,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 28.3,
+      "at_step": 0,
+      "cycle": 1,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 147.9,
+      "at_step": 0,
+      "cycle": 4,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 321.2,
+      "at_step": 0,
+      "cycle": 11,
+      "station": "pin_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 346.3,
+      "at_step": 2,
+      "cycle": 11,
+      "during": "lift base-40 from fixture",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 417.9,
+      "at_step": 0,
+      "cycle": 13,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 456.5,
+      "at_step": 0,
+      "cycle": 15,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 518.2,
+      "at_step": 0,
+      "cycle": 18,
+      "station": "pin_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 538.3,
+      "at_step": 2,
+      "cycle": 18,
+      "during": "lift base-40 from fixture",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 764.3,
+      "at_step": 0,
+      "cycle": 20,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 802.9,
+      "at_step": 0,
+      "cycle": 22,
+      "station": "pin_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 823.0,
+      "at_step": 2,
+      "cycle": 22,
+      "during": "lift base-40 from fixture",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    }
+  ],
+  "task": "operate-feeders",
+  "tool_calls": 47
+}

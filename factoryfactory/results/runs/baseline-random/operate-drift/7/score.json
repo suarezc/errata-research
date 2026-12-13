@@ -1,0 +1,131 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 900.3,
+  "cycles_started": 7,
+  "drift": {
+    "by_mm": [
+      -3.02,
+      3.31
+    ],
+    "station": "base_in"
+  },
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "4": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 1,
+      "when": 0.5821752518926533
+    }
+  },
+  "good": 3,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 1
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 1,
+  "percent": 1.02,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 0.4,
+  "score": 1.6,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 1,
+    "peg-12": 3
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 507.5,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 780.8,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 887.3,
+      "cycle": 5,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 38.6,
+      "at_step": 3,
+      "cycle": 0,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "after_step": 1,
+      "at_s": 270.8,
+      "at_step": 2,
+      "cycle": 1,
+      "read_mm": 49.7,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        43.08291772252625,
+        32.09480442606182
+      ]
+    },
+    {
+      "at_s": 403.5,
+      "at_step": 0,
+      "cycle": 2,
+      "during": "lift base-40 from base_in",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 785.5,
+      "at_step": 0,
+      "cycle": 4,
+      "during": "lift base-40 from base_in",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 813.0,
+      "at_step": 1,
+      "cycle": 4,
+      "during": "over fixture with peg-12",
+      "jaw_mm": 54.1,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 887.6,
+      "at_step": 0,
+      "cycle": 6,
+      "station": "pin_in",
+      "stopped": "no part at an input"
+    }
+  ],
+  "task": "operate-drift",
+  "tool_calls": 105
+}

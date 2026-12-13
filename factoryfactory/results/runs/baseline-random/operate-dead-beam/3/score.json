@@ -1,0 +1,81 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": [
+    "out",
+    5
+  ],
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 903.8,
+  "cycles_started": 3,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.38125746792784904
+    }
+  },
+  "good": 2,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 1,
+  "percent": -1.79,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": -0.7,
+  "score": -2.8,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 2,
+    "peg-12": 1
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 103.9,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 903.8,
+      "cycle": 2,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 111.2,
+      "at_step": 0,
+      "cycle": 1,
+      "during": "set base-40 in fixture",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    }
+  ],
+  "task": "operate-dead-beam",
+  "tool_calls": 113
+}

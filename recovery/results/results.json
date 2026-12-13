@@ -1,0 +1,842 @@
+[
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock policy",
+  "successes": 1,
+  "episodes": 40,
+  "low": 0.004,
+  "high": 0.129,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   1
+  ],
+  "log": "logs/s1-Ad.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock policy with the tuned rescue program taking over",
+  "successes": 40,
+  "episodes": 40,
+  "low": 0.912,
+  "high": 1.0,
+  "reflex_fired_in": 40,
+  "successes_by_task": [
+   40
+  ],
+  "log": "logs/s1-B.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock policy with the one-shot rescue program taking over",
+  "successes": 39,
+  "episodes": 40,
+  "low": 0.871,
+  "high": 0.996,
+  "reflex_fired_in": 39,
+  "successes_by_task": [
+   39
+  ],
+  "log": "logs/s2m-B.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on 10 rescues from the tuned program",
+  "successes": 37,
+  "episodes": 40,
+  "low": 0.801,
+  "high": 0.974,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   37
+  ],
+  "log": "logs/sc-D10-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on 25 rescues from the tuned program",
+  "successes": 37,
+  "episodes": 40,
+  "low": 0.801,
+  "high": 0.974,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   37
+  ],
+  "log": "logs/sc-D25-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on 50 rescues from the tuned program",
+  "successes": 36,
+  "episodes": 40,
+  "low": 0.769,
+  "high": 0.96,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   36
+  ],
+  "log": "logs/sc-D50-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on 100 rescues from the tuned program",
+  "successes": 38,
+  "episodes": 40,
+  "low": 0.835,
+  "high": 0.986,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   38
+  ],
+  "log": "logs/sc-D100-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on the same 100 rescues, second training",
+  "successes": 34,
+  "episodes": 40,
+  "low": 0.709,
+  "high": 0.929,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   34
+  ],
+  "log": "logs/sc-D100b-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on 100 rescues from the one-shot program",
+  "successes": 35,
+  "episodes": 40,
+  "low": 0.739,
+  "high": 0.945,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   35
+  ],
+  "log": "logs/sc-D100m-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "control: fine-tuned on 25 undisturbed episodes, no rescues",
+  "successes": 0,
+  "episodes": 40,
+  "low": 0.0,
+  "high": 0.088,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   0
+  ],
+  "log": "logs/sc-C-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "control: fine-tuned on 191 undisturbed episodes, no rescues",
+  "successes": 0,
+  "episodes": 40,
+  "low": 0.0,
+  "high": 0.088,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   0
+  ],
+  "log": "logs/sc-E-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on 100 rescues with 120 episodes of the original training set added",
+  "successes": 35,
+  "episodes": 40,
+  "low": 0.739,
+  "high": 0.945,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   35
+  ],
+  "log": "logs/sc-R50-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "fine-tuned on 100 rescues with 440 episodes of the original training set added",
+  "successes": 29,
+  "episodes": 40,
+  "low": 0.572,
+  "high": 0.839,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   29
+  ],
+  "log": "logs/sc-R80-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock policy with the reflex beside it",
+  "successes": 38,
+  "episodes": 40,
+  "low": 0.835,
+  "high": 0.986,
+  "reflex_fired_in": 40,
+  "successes_by_task": [
+   38
+  ],
+  "log": "logs/w-home-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock policy with the reflex that keeps no memory of earlier steps",
+  "successes": 31,
+  "episodes": 40,
+  "low": 0.625,
+  "high": 0.877,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   31
+  ],
+  "log": "logs/w-reflex-shut-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus the attention part of the 100-rescue weight change",
+  "successes": 38,
+  "episodes": 40,
+  "low": 0.835,
+  "high": 0.986,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   38
+  ],
+  "log": "logs/sc-w-attn-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus the MLP part of the 100-rescue weight change",
+  "successes": 6,
+  "episodes": 40,
+  "low": 0.071,
+  "high": 0.291,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   6
+  ],
+  "log": "logs/sc-w-mlp-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus the weight change in layers 0 to 5",
+  "successes": 17,
+  "episodes": 40,
+  "low": 0.285,
+  "high": 0.578,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   17
+  ],
+  "log": "logs/sc-w-Llo-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus the weight change in layers 6 to 10",
+  "successes": 7,
+  "episodes": 40,
+  "low": 0.087,
+  "high": 0.319,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   7
+  ],
+  "log": "logs/sc-w-Lmid-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus the weight change in layers 11 to 15",
+  "successes": 1,
+  "episodes": 40,
+  "low": 0.004,
+  "high": 0.129,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   1
+  ],
+  "log": "logs/sc-w-Lhi-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus 25% of the weight change",
+  "successes": 6,
+  "episodes": 40,
+  "low": 0.071,
+  "high": 0.291,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   6
+  ],
+  "log": "logs/sc-w-a25-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus 50% of the weight change",
+  "successes": 25,
+  "episodes": 40,
+  "low": 0.47,
+  "high": 0.758,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   25
+  ],
+  "log": "logs/sc-w-a50-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "stock plus 75% of the weight change",
+  "successes": 39,
+  "episodes": 40,
+  "low": 0.871,
+  "high": 0.996,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   39
+  ],
+  "log": "logs/sc-w-a75-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "weight edit, first version",
+  "successes": 1,
+  "episodes": 40,
+  "low": 0.004,
+  "high": 0.129,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   1
+  ],
+  "log": "logs/sc-w-edit1-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "weight edit, refitted on the edited model's own states",
+  "successes": 14,
+  "episodes": 40,
+  "low": 0.221,
+  "high": 0.505,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   14
+  ],
+  "log": "logs/sc-w-edit5-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "weight edit, position read-out refitted too",
+  "successes": 16,
+  "episodes": 40,
+  "low": 0.263,
+  "high": 0.554,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   16
+  ],
+  "log": "logs/sc-w-edit7-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "weight edit control: sign reversed",
+  "successes": 0,
+  "episodes": 40,
+  "low": 0.0,
+  "high": 0.088,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   0
+  ],
+  "log": "logs/sc-w-edit5neg-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "weight edit control: random trigger direction",
+  "successes": 0,
+  "episodes": 40,
+  "low": 0.0,
+  "high": 0.088,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   0
+  ],
+  "log": "logs/sc-w-edit5rnd-d.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back where it started as it is lifted; seeds 200000 to 200039",
+  "condition": "weight edit, trigger refitted further",
+  "successes": 7,
+  "episodes": 40,
+  "low": 0.087,
+  "high": 0.319,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   7
+  ],
+  "log": "logs/sc-w-edit6-d.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "stock policy",
+  "successes": 20,
+  "episodes": 20,
+  "low": 0.839,
+  "high": 1.0,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   20
+  ],
+  "log": "logs/s1-Au.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on 10 rescues from the tuned program",
+  "successes": 17,
+  "episodes": 20,
+  "low": 0.64,
+  "high": 0.948,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   17
+  ],
+  "log": "logs/sc-D10-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on 25 rescues from the tuned program",
+  "successes": 19,
+  "episodes": 20,
+  "low": 0.764,
+  "high": 0.991,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   19
+  ],
+  "log": "logs/sc-D25-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on 50 rescues from the tuned program",
+  "successes": 18,
+  "episodes": 20,
+  "low": 0.699,
+  "high": 0.972,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   18
+  ],
+  "log": "logs/sc-D50-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on 100 rescues from the tuned program",
+  "successes": 20,
+  "episodes": 20,
+  "low": 0.839,
+  "high": 1.0,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   20
+  ],
+  "log": "logs/sc-D100-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on the same 100 rescues, second training",
+  "successes": 18,
+  "episodes": 20,
+  "low": 0.699,
+  "high": 0.972,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   18
+  ],
+  "log": "logs/sc-D100b-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on 100 rescues from the one-shot program",
+  "successes": 19,
+  "episodes": 20,
+  "low": 0.764,
+  "high": 0.991,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   19
+  ],
+  "log": "logs/sc-D100m-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "control: fine-tuned on 25 undisturbed episodes, no rescues",
+  "successes": 20,
+  "episodes": 20,
+  "low": 0.839,
+  "high": 1.0,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   20
+  ],
+  "log": "logs/sc-C-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "control: fine-tuned on 191 undisturbed episodes, no rescues",
+  "successes": 20,
+  "episodes": 20,
+  "low": 0.839,
+  "high": 1.0,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   20
+  ],
+  "log": "logs/sc-E-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on 100 rescues with 120 episodes of the original training set added",
+  "successes": 20,
+  "episodes": 20,
+  "low": 0.839,
+  "high": 1.0,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   20
+  ],
+  "log": "logs/sc-R50-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "fine-tuned on 100 rescues with 440 episodes of the original training set added",
+  "successes": 16,
+  "episodes": 20,
+  "low": 0.584,
+  "high": 0.919,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   16
+  ],
+  "log": "logs/sc-R80-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "stock policy with the reflex beside it",
+  "successes": 20,
+  "episodes": 20,
+  "low": 0.839,
+  "high": 1.0,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   20
+  ],
+  "log": "logs/w-home-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "stock plus the attention part of the 100-rescue weight change",
+  "successes": 20,
+  "episodes": 20,
+  "low": 0.839,
+  "high": 1.0,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   20
+  ],
+  "log": "logs/sc-w-attn-u.world.jsonl"
+ },
+ {
+  "test": "task 2, nothing changed; seeds 200040 to 200059",
+  "condition": "weight edit, position read-out refitted too",
+  "successes": 19,
+  "episodes": 20,
+  "low": 0.764,
+  "high": 0.991,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   19
+  ],
+  "log": "logs/sc-w-edit7-u.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back 4 cm from where it started; seeds 200000 to 200039",
+  "condition": "stock policy",
+  "successes": 0,
+  "episodes": 40,
+  "low": 0.0,
+  "high": 0.088,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   0
+  ],
+  "log": "logs/s6-A.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back 4 cm from where it started; seeds 200000 to 200039",
+  "condition": "fine-tuned on 100 rescues from the tuned program",
+  "successes": 32,
+  "episodes": 40,
+  "low": 0.652,
+  "high": 0.895,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   32
+  ],
+  "log": "logs/s6-D100.world.jsonl"
+ },
+ {
+  "test": "task 2, bowl put back 4 cm from where it started; seeds 200000 to 200039",
+  "condition": "stock policy with the reflex beside it",
+  "successes": 30,
+  "episodes": 40,
+  "low": 0.598,
+  "high": 0.858,
+  "reflex_fired_in": 40,
+  "successes_by_task": [
+   30
+  ],
+  "log": "logs/w-watch-4cm.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "stock policy",
+  "successes": 84,
+  "episodes": 100,
+  "low": 0.756,
+  "high": 0.899,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   9,
+   9,
+   10,
+   9,
+   8,
+   6,
+   8,
+   9,
+   7,
+   9
+  ],
+  "log": "logs/std.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "fine-tuned on 10 rescues from the tuned program",
+  "successes": 33,
+  "episodes": 100,
+  "low": 0.246,
+  "high": 0.427,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   2,
+   0,
+   10,
+   7,
+   1,
+   0,
+   5,
+   8,
+   0,
+   0
+  ],
+  "log": "logs/std-D10.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "fine-tuned on 100 rescues from the tuned program",
+  "successes": 45,
+  "episodes": 100,
+  "low": 0.356,
+  "high": 0.548,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   5,
+   1,
+   10,
+   8,
+   1,
+   0,
+   8,
+   9,
+   0,
+   3
+  ],
+  "log": "logs/std5.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "fine-tuned on 100 rescues from the one-shot program",
+  "successes": 38,
+  "episodes": 100,
+  "low": 0.291,
+  "high": 0.478,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   3,
+   2,
+   10,
+   8,
+   2,
+   0,
+   2,
+   6,
+   2,
+   3
+  ],
+  "log": "logs/std5m.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "fine-tuned on 100 rescues with 120 episodes of the original training set added",
+  "successes": 80,
+  "episodes": 100,
+  "low": 0.711,
+  "high": 0.867,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   9,
+   9,
+   10,
+   9,
+   6,
+   6,
+   9,
+   9,
+   5,
+   8
+  ],
+  "log": "logs/std5R50.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "fine-tuned on 100 rescues with 440 episodes of the original training set added",
+  "successes": 83,
+  "episodes": 100,
+  "low": 0.745,
+  "high": 0.891,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   10,
+   10,
+   9,
+   10,
+   9,
+   6,
+   9,
+   6,
+   5,
+   9
+  ],
+  "log": "logs/std5R80.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "stock policy with the reflex beside it",
+  "successes": 87,
+  "episodes": 100,
+  "low": 0.79,
+  "high": 0.922,
+  "reflex_fired_in": 11,
+  "successes_by_task": [
+   9,
+   10,
+   10,
+   9,
+   10,
+   6,
+   9,
+   9,
+   5,
+   10
+  ],
+  "log": "logs/std-watch.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "stock plus the attention part of the 100-rescue weight change",
+  "successes": 74,
+  "episodes": 100,
+  "low": 0.646,
+  "high": 0.816,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   9,
+   10,
+   10,
+   9,
+   4,
+   7,
+   7,
+   9,
+   3,
+   6
+  ],
+  "log": "logs/std-w-attn.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Spatial, ten tasks, ten stored starts each, nothing changed",
+  "condition": "weight edit, position read-out refitted too",
+  "successes": 42,
+  "episodes": 100,
+  "low": 0.328,
+  "high": 0.518,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   6,
+   0,
+   10,
+   7,
+   2,
+   3,
+   7,
+   7,
+   0,
+   0
+  ],
+  "log": "logs/std-edit7.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Object, ten tasks, ten stored starts each, nothing changed",
+  "condition": "stock policy",
+  "successes": 77,
+  "episodes": 100,
+  "low": 0.678,
+  "high": 0.842,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   7,
+   10,
+   9,
+   9,
+   6,
+   8,
+   10,
+   7,
+   3,
+   8
+  ],
+  "log": "logs/obj-stock.world.jsonl"
+ },
+ {
+  "test": "LIBERO-Object, ten tasks, ten stored starts each, nothing changed",
+  "condition": "fine-tuned on 100 rescues with 120 episodes of the original training set added",
+  "successes": 87,
+  "episodes": 100,
+  "low": 0.79,
+  "high": 0.922,
+  "reflex_fired_in": 0,
+  "successes_by_task": [
+   9,
+   10,
+   7,
+   10,
+   8,
+   8,
+   10,
+   10,
+   8,
+   7
+  ],
+  "log": "logs/obj-R50.world.jsonl"
+ }
+]

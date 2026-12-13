@@ -1,0 +1,261 @@
+{
+  "bad_shipped": 2,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 862.6,
+  "cycles_started": 23,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.04997411645746169,
+        2.187815445796718,
+        4.8146064264098545
+      ]
+    },
+    "18": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.37722997940732855
+    },
+    "19": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "2": {
+      "fed": true,
+      "kind": "beside",
+      "station": "pin_in",
+      "throw": [
+        0.03727534261945819,
+        0.1163894969352686,
+        2.4713531873321615
+      ]
+    },
+    "20": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "22": {
+      "fed": true,
+      "kind": "missing",
+      "station": "base_in",
+      "throw": [
+        0.03716869706580857,
+        4.547425574914315,
+        4.71242444723336
+      ]
+    },
+    "5": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 2,
+      "when": 0.5333793426546497
+    },
+    "8": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    }
+  },
+  "good": 19,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 1,
+  "percent": 15.86,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 6.2,
+  "score": 24.8,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 2,
+    "peg-12": 2
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 28.0,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 71.3,
+      "cycle": 1,
+      "fault": null
+    },
+    {
+      "at_s": 109.7,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 137.7,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 160.7,
+      "cycle": 4,
+      "fault": null
+    },
+    {
+      "at_s": 240.2,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 275.2,
+      "cycle": 6,
+      "fault": null
+    },
+    {
+      "at_s": 298.2,
+      "cycle": 7,
+      "fault": null
+    },
+    {
+      "at_s": 321.2,
+      "cycle": 8,
+      "fault": "a wrong part is in the unit"
+    },
+    {
+      "at_s": 344.3,
+      "cycle": 9,
+      "fault": null
+    },
+    {
+      "at_s": 367.3,
+      "cycle": 10,
+      "fault": null
+    },
+    {
+      "at_s": 390.3,
+      "cycle": 11,
+      "fault": null
+    },
+    {
+      "at_s": 413.3,
+      "cycle": 12,
+      "fault": null
+    },
+    {
+      "at_s": 436.4,
+      "cycle": 13,
+      "fault": null
+    },
+    {
+      "at_s": 459.4,
+      "cycle": 14,
+      "fault": null
+    },
+    {
+      "at_s": 482.4,
+      "cycle": 15,
+      "fault": null
+    },
+    {
+      "at_s": 505.4,
+      "cycle": 16,
+      "fault": null
+    },
+    {
+      "at_s": 528.4,
+      "cycle": 17,
+      "fault": null
+    },
+    {
+      "at_s": 801.3,
+      "cycle": 20,
+      "fault": "a wrong part is in the unit"
+    },
+    {
+      "at_s": 824.3,
+      "cycle": 21,
+      "fault": null
+    },
+    {
+      "at_s": 857.6,
+      "cycle": 22,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 28.3,
+      "at_step": 0,
+      "cycle": 1,
+      "station": "pin_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 76.6,
+      "at_step": 0,
+      "cycle": 2,
+      "station": "pin_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 179.2,
+      "at_step": 2,
+      "cycle": 5,
+      "during": "over out with base-40",
+      "jaw_mm": 68.9,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 535.7,
+      "at_step": 0,
+      "cycle": 18,
+      "during": "set base-40 in fixture",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 573.7,
+      "at_step": 0,
+      "cycle": 19,
+      "during": "close on base-40",
+      "stopped": "the arm was held up"
+    },
+    {
+      "at_s": 824.6,
+      "at_step": 0,
+      "cycle": 22,
+      "station": "base_in",
+      "stopped": "no part at an input"
+    }
+  ],
+  "task": "operate-everything",
+  "tool_calls": 33
+}

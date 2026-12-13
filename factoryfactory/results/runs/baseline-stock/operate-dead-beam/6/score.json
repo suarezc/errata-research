@@ -1,0 +1,107 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 1296.5,
+  "cycles_started": 6,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 2,
+      "when": 0.5186144074415618
+    },
+    "3": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.6754562862693183
+    }
+  },
+  "good": 2,
+  "left_loose": {
+    "base-40": 1,
+    "peg-12": 1
+  },
+  "left_over": null,
+  "maintenance": 1,
+  "people": 3,
+  "percent": -27.12,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": -10.6,
+  "score": -42.4,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 4,
+    "peg-12": 4
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 28.0,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 259.6,
+      "cycle": 2,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 46.5,
+      "at_step": 2,
+      "cycle": 1,
+      "during": "over out with base-40",
+      "jaw_mm": 66.5,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 265.4,
+      "at_step": 0,
+      "cycle": 3,
+      "during": "over fixture with base-40",
+      "jaw_mm": 87.2,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 478.5,
+      "at_step": 3,
+      "cycle": 4,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 691.5,
+      "at_step": 3,
+      "cycle": 5,
+      "station": "out",
+      "stopped": "nothing at the output"
+    }
+  ],
+  "task": "operate-dead-beam",
+  "tool_calls": 8
+}

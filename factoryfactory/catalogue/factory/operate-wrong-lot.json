@@ -1,0 +1,42 @@
+{
+ "name": "operate-wrong-lot",
+ "about": "Short pins mixed into the pin feeder: nothing trips unless the operator sets a check.",
+ "family": "operate",
+ "cell": "standard-grid",
+ "shift_seconds": 900,
+ "think_seconds": 5,
+ "bin": {
+  "at": [
+   0.1,
+   0.215
+  ],
+  "size": [
+   0.07,
+   0.07
+  ],
+  "wall": 0.02
+ },
+ "person_seconds": 180,
+ "maintenance_seconds": 600,
+ "economics": {
+  "good_unit": 1.0,
+  "bad_unit_shipped": 5.0,
+  "part": {
+   "base-40": 0.3,
+   "peg-12": 0.1
+  },
+  "person_call": 2.0,
+  "maintenance_call": 5.0
+ },
+ "faults": {
+  "rate": 0.25,
+  "mix": {
+   "wrong": 1
+  },
+  "wrong": {
+   "peg-12": {
+    "length": 0.03
+   }
+  }
+ }
+}

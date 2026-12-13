@@ -1,0 +1,72 @@
+{
+  "agent": "claude:claude-fable-5-2",
+  "budget": {
+    "nudges": 1,
+    "seconds": 2400,
+    "turns": 200
+  },
+  "client": {
+    "cli": "claude",
+    "mcp_servers": [
+      {
+        "name": "cell",
+        "source": "dynamic",
+        "status": "connected"
+      }
+    ],
+    "model": "claude-fable-5-2",
+    "permission_mode": "default",
+    "tools": [
+      "mcp__cell__abandon",
+      "mcp__cell__call_maintenance",
+      "mcp__cell__call_person",
+      "mcp__cell__end_shift",
+      "mcp__cell__feed",
+      "mcp__cell__jaw",
+      "mcp__cell__locate",
+      "mcp__cell__look",
+      "mcp__cell__measure",
+      "mcp__cell__mute",
+      "mcp__cell__pick",
+      "mcp__cell__place",
+      "mcp__cell__put",
+      "mcp__cell__reject",
+      "mcp__cell__resume",
+      "mcp__cell__run",
+      "mcp__cell__set_check",
+      "mcp__cell__ship",
+      "mcp__cell__stand_aside",
+      "mcp__cell__status",
+      "mcp__cell__take",
+      "mcp__cell__teach"
+    ],
+    "version": "2.1.321"
+  },
+  "ended": {
+    "how": "end_shift",
+    "nudged": false,
+    "runner_ended_shift": false,
+    "why": "end_shift answered that the shift was over"
+  },
+  "harness": "errata-inference factory 0.1.0",
+  "kind": "claude",
+  "model": "claude-fable-5-2",
+  "nudge": "The shift is not over. Continue, or call end_shift.",
+  "salt_sha256": "ef260e9aa3c6",
+  "seed": 1,
+  "started": "2026-12-09T03:23:04.672Z",
+  "system_prompt": "You are the operator of a robotic assembly cell for one shift. The first message is your brief: everything you are told about the cell before the shift. You act only by calling the tools you are given, and every call takes time off the shift's clock. Nobody is there to answer questions. Work until the shift is over, or call end_shift when nothing more is worth doing.",
+  "task": "operate-handover",
+  "tokens": {
+    "input": 141492,
+    "input_read_from_cache": 136386,
+    "input_written_to_cache": 5074,
+    "output": 3217
+  },
+  "tokens_from": "the claude CLI's count for each stretch of the conversation",
+  "tool_calls": 22,
+  "turns": 16,
+  "usd": 0.23739719999999995,
+  "usd_from": "the claude CLI's own figure, at list prices",
+  "wall_seconds": 68.4
+}

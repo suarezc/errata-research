@@ -1,0 +1,331 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": [
+    "out",
+    6
+  ],
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 898.0,
+  "cycles_started": 24,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "14": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 1,
+      "when": 0.43238103077439594
+    },
+    "24": {
+      "kind": "beside",
+      "station": "pin_in",
+      "throw": [
+        0.059718360307879234,
+        4.776096994804023,
+        3.295843242228398
+      ]
+    }
+  },
+  "good": 24,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 0,
+  "percent": 61.14,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 23.9,
+  "score": 95.6,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 0,
+    "peg-12": 1
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 64.5,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 93.4,
+      "cycle": 1,
+      "fault": null
+    },
+    {
+      "at_s": 117.3,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 141.3,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 165.2,
+      "cycle": 4,
+      "fault": null
+    },
+    {
+      "at_s": 189.1,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 243.3,
+      "cycle": 6,
+      "fault": null
+    },
+    {
+      "at_s": 282.7,
+      "cycle": 7,
+      "fault": null
+    },
+    {
+      "at_s": 328.4,
+      "cycle": 8,
+      "fault": null
+    },
+    {
+      "at_s": 367.8,
+      "cycle": 9,
+      "fault": null
+    },
+    {
+      "at_s": 414.4,
+      "cycle": 10,
+      "fault": null
+    },
+    {
+      "at_s": 450.3,
+      "cycle": 11,
+      "fault": null
+    },
+    {
+      "at_s": 484.2,
+      "cycle": 12,
+      "fault": null
+    },
+    {
+      "at_s": 518.1,
+      "cycle": 13,
+      "fault": null
+    },
+    {
+      "at_s": 587.8,
+      "cycle": 14,
+      "fault": null
+    },
+    {
+      "at_s": 621.7,
+      "cycle": 15,
+      "fault": null
+    },
+    {
+      "at_s": 655.6,
+      "cycle": 16,
+      "fault": null
+    },
+    {
+      "at_s": 689.5,
+      "cycle": 17,
+      "fault": null
+    },
+    {
+      "at_s": 723.5,
+      "cycle": 18,
+      "fault": null
+    },
+    {
+      "at_s": 757.4,
+      "cycle": 19,
+      "fault": null
+    },
+    {
+      "at_s": 791.3,
+      "cycle": 20,
+      "fault": null
+    },
+    {
+      "at_s": 825.2,
+      "cycle": 21,
+      "fault": null
+    },
+    {
+      "at_s": 859.1,
+      "cycle": 22,
+      "fault": null
+    },
+    {
+      "at_s": 893.0,
+      "cycle": 23,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "after_step": 1,
+      "at_s": 39.4,
+      "at_step": 2,
+      "cycle": 0,
+      "read_mm": 47.1,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        48.0,
+        56.0
+      ]
+    },
+    {
+      "at_s": 213.0,
+      "at_step": 3,
+      "cycle": 6,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 316.6,
+      "at_step": 3,
+      "cycle": 8,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 362.8,
+      "at_step": 3,
+      "cycle": 9,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 396.8,
+      "at_step": 3,
+      "cycle": 10,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 445.3,
+      "at_step": 3,
+      "cycle": 11,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 479.2,
+      "at_step": 3,
+      "cycle": 12,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 513.1,
+      "at_step": 3,
+      "cycle": 13,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 535.2,
+      "at_step": 1,
+      "cycle": 14,
+      "during": "over fixture with peg-12",
+      "jaw_mm": 65.6,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 582.8,
+      "at_step": 3,
+      "cycle": 14,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 616.7,
+      "at_step": 3,
+      "cycle": 15,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 650.6,
+      "at_step": 3,
+      "cycle": 16,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 684.5,
+      "at_step": 3,
+      "cycle": 17,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 718.5,
+      "at_step": 3,
+      "cycle": 18,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 752.4,
+      "at_step": 3,
+      "cycle": 19,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 786.3,
+      "at_step": 3,
+      "cycle": 20,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 820.2,
+      "at_step": 3,
+      "cycle": 21,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 854.1,
+      "at_step": 3,
+      "cycle": 22,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 888.0,
+      "at_step": 3,
+      "cycle": 23,
+      "station": "out",
+      "stopped": "nothing at the output"
+    }
+  ],
+  "task": "operate-dead-beam",
+  "tool_calls": 59
+}

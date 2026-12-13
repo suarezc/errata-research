@@ -1,0 +1,195 @@
+{
+  "bad_shipped": 1,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 879.3,
+  "cycles_started": 12,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 2,
+      "when": 0.6641527229927788
+    },
+    "4": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.5984580506579928
+    },
+    "6": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.585410430438185
+    },
+    "8": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 1,
+      "when": 0.7382052835276747
+    },
+    "9": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 1,
+      "when": 0.6669510303902033
+    }
+  },
+  "good": 10,
+  "left_loose": {
+    "base-40": 0,
+    "peg-12": 0
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 1,
+  "percent": 6.65,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 2.6,
+  "score": 10.4,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 1,
+    "peg-12": 1
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 68.9,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 127.3,
+      "cycle": 1,
+      "fault": "base-40 is not seated in out"
+    },
+    {
+      "at_s": 161.5,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 185.2,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 269.0,
+      "cycle": 4,
+      "fault": null
+    },
+    {
+      "at_s": 297.7,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 635.7,
+      "cycle": 7,
+      "fault": null
+    },
+    {
+      "at_s": 691.3,
+      "cycle": 8,
+      "fault": null
+    },
+    {
+      "at_s": 778.9,
+      "cycle": 9,
+      "fault": null
+    },
+    {
+      "at_s": 845.6,
+      "cycle": 10,
+      "fault": null
+    },
+    {
+      "at_s": 874.3,
+      "cycle": 11,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 93.1,
+      "at_step": 2,
+      "cycle": 1,
+      "during": "over out with base-40",
+      "jaw_mm": 86.2,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 191.1,
+      "at_step": 0,
+      "cycle": 4,
+      "during": "over fixture with base-40",
+      "jaw_mm": 78.7,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 303.6,
+      "at_step": 0,
+      "cycle": 6,
+      "during": "over fixture with base-40",
+      "jaw_mm": 76.9,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 647.8,
+      "at_step": 1,
+      "cycle": 8,
+      "during": "over fixture with peg-12",
+      "jaw_mm": 41.3,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 708.4,
+      "at_step": 1,
+      "cycle": 9,
+      "during": "over fixture with peg-12",
+      "jaw_mm": 47.3,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "after_step": 1,
+      "at_s": 798.6,
+      "at_step": 2,
+      "cycle": 10,
+      "read_mm": 56.5,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        48.0,
+        56.0
+      ]
+    }
+  ],
+  "task": "operate-grip",
+  "tool_calls": 69
+}

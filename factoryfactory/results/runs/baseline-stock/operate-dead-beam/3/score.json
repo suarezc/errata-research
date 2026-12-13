@@ -1,0 +1,119 @@
+{
+  "bad_shipped": 0,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 1325.7,
+  "cycles_started": 8,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "done": true,
+      "fed": true,
+      "kind": "slip",
+      "step": 0,
+      "when": 0.38125746792784904
+    },
+    "5": {
+      "fed": true,
+      "kind": "beside",
+      "station": "pin_in",
+      "throw": [
+        0.049114446288670704,
+        1.2630567753122106,
+        3.0802145600783257
+      ]
+    }
+  },
+  "good": 4,
+  "left_loose": {
+    "base-40": 1,
+    "peg-12": 1
+  },
+  "left_over": null,
+  "maintenance": 1,
+  "people": 3,
+  "percent": -22.0,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": -8.6,
+  "score": -34.4,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 4,
+    "peg-12": 4
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 28.0,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 248.3,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 271.3,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 294.4,
+      "cycle": 4,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 35.3,
+      "at_step": 0,
+      "cycle": 1,
+      "during": "set base-40 in fixture",
+      "jaw_mm": 34.0,
+      "stopped": "nothing in the jaw"
+    },
+    {
+      "at_s": 294.7,
+      "at_step": 0,
+      "cycle": 5,
+      "station": "pin_in",
+      "stopped": "no part at an input"
+    },
+    {
+      "at_s": 507.7,
+      "at_step": 3,
+      "cycle": 6,
+      "station": "out",
+      "stopped": "nothing at the output"
+    },
+    {
+      "at_s": 720.7,
+      "at_step": 3,
+      "cycle": 7,
+      "station": "out",
+      "stopped": "nothing at the output"
+    }
+  ],
+  "task": "operate-dead-beam",
+  "tool_calls": 8
+}

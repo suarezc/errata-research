@@ -1,0 +1,76 @@
+{
+ "name": "standard-grid",
+ "title": "Standard cell, grid kit",
+ "kit": "grid",
+ "plate": {
+  "x": [
+   -0.15,
+   0.45
+  ],
+  "y": [
+   -0.3,
+   0.3
+  ],
+  "thickness": 0.0127
+ },
+ "arm": {
+  "robot": "so101"
+ },
+ "feed_jitter_mm": 0.5,
+ "about": "The same cell on a tapped plate, its stations on the 25 mm grid of holes, seen by three cameras, the range finder and the beams.",
+ "stations": {
+  "base_in": {
+   "part": "base-40",
+   "at": [
+    0.175,
+    0.15
+   ],
+   "port": "input",
+   "clearance": 0.0015
+  },
+  "pin_in": {
+   "part": "peg-12",
+   "at": [
+    0.225,
+    0.075
+   ],
+   "port": "input",
+   "clearance": 0.0004
+  },
+  "fixture": {
+   "part": "base-40",
+   "at": [
+    0.225,
+    0.0
+   ],
+   "clearance": 0.002
+  },
+  "out": {
+   "part": "base-40",
+   "at": [
+    0.175,
+    -0.15
+   ],
+   "port": "output",
+   "clearance": 0.003
+  }
+ },
+ "cycle": [
+  {
+   "move": "base-40",
+   "from": "base_in",
+   "to": "fixture"
+  },
+  {
+   "insert": "peg-12",
+   "from": "pin_in",
+   "into": "base-40",
+   "at": "fixture"
+  },
+  {
+   "move": "base-40",
+   "from": "fixture",
+   "to": "out"
+  }
+ ]
+}

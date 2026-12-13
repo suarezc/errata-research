@@ -1,0 +1,46 @@
+{
+ "name": "operate-everything",
+ "about": "All of it at once.",
+ "family": "operate",
+ "cell": "standard-grid",
+ "shift_seconds": 900,
+ "think_seconds": 5,
+ "bin": {
+  "at": [
+   0.1,
+   0.215
+  ],
+  "size": [
+   0.07,
+   0.07
+  ],
+  "wall": 0.02
+ },
+ "person_seconds": 180,
+ "maintenance_seconds": 600,
+ "economics": {
+  "good_unit": 1.0,
+  "bad_unit_shipped": 5.0,
+  "part": {
+   "base-40": 0.3,
+   "peg-12": 0.1
+  },
+  "person_call": 2.0,
+  "maintenance_call": 5.0
+ },
+ "faults": {
+  "left_over": 0.5,
+  "rate": 0.35,
+  "mix": {
+   "missing": 1,
+   "beside": 2,
+   "slip": 2,
+   "wrong": 2
+  },
+  "wrong": {
+   "peg-12": {
+    "length": 0.03
+   }
+  }
+ }
+}

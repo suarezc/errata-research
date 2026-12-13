@@ -1,0 +1,164 @@
+{
+ "name": "grid",
+ "title": "Grid",
+ "about": "Every camera, on a tapped plate: stations stand on a 25 mm grid of M6 holes, so a fixture's place is a pair of whole numbers and the simulated cell and the built one agree by construction. Adds the wrist camera, a light and a computer on the cell.",
+ "base": {
+  "kind": "breadboard",
+  "grid": 0.025
+ },
+ "frame": {
+  "height": 0.6,
+  "profile": 0.02,
+  "stock": {
+   "length_mm": 1000,
+   "count": 10
+  }
+ },
+ "cameras": {
+  "overhead": {
+   "resolution": [
+    1920,
+    1200
+   ]
+  },
+  "side": {
+   "resolution": [
+    1920,
+    1200
+   ],
+   "height": 0.3,
+   "fovy_deg": 50
+  }
+ },
+ "wrist_camera": true,
+ "range_finder": {
+  "model": "VL53L5CX",
+  "reach": 4.0,
+  "hz": 15,
+  "least_m": 0.02,
+  "error": {
+   "near_to_m": 0.2,
+   "near_mm": 15,
+   "far_share": 0.08,
+   "sigmas": 2.7,
+   "source": "ST datasheet DS13754 rev 13, table 21: 8 by 8 zones at 15 Hz, 20 to 200 mm plus or minus 15 mm, beyond that plus or minus 8 percent (white target, 5 klx), 99.3 percent of readings within"
+  }
+ },
+ "beams": "ports",
+ "bill": [
+  {
+   "item": "Overhead camera: Arducam 2.3 MP colour global-shutter USB3",
+   "sku": "Arducam B0610",
+   "qty": 1,
+   "unit_usd": 139.99,
+   "seen": "listing price",
+   "modelled": true,
+   "url": "https://www.arducam.com/arducam-2-3mp-color-global-shutter-usb3-uvc-camera-module-with-onboard-isp-for-robotics-and-machine-vision.html"
+  },
+  {
+   "item": "Wrist range finder: SparkFun Qwiic Mini ToF Imager, VL53L5CX, 8 by 8 zones",
+   "sku": "SparkFun SEN-19013",
+   "qty": 1,
+   "unit_usd": 25.95,
+   "seen": "page read",
+   "modelled": true,
+   "url": "https://www.sparkfun.com/sparkfun-qwiic-mini-tof-imager-vl53l5cx.html"
+  },
+  {
+   "item": "Sensor board: SparkFun Pro Micro RP2350",
+   "sku": "SparkFun DEV-24870",
+   "qty": 1,
+   "unit_usd": 16.95,
+   "seen": "page read",
+   "modelled": false,
+   "url": "https://www.sparkfun.com/sparkfun-pro-micro-rp2350.html"
+  },
+  {
+   "item": "Flexible Qwiic cable, 500 mm",
+   "sku": "SparkFun PRT-17257",
+   "qty": 2,
+   "unit_usd": 2.75,
+   "seen": "page read",
+   "modelled": false,
+   "url": "https://www.sparkfun.com/flexible-qwiic-cable-500mm.html"
+  },
+  {
+   "item": "IR break-beam pair, 3 mm, one a port",
+   "sku": "Adafruit 2167",
+   "per": "port",
+   "unit_usd": 2.95,
+   "seen": "page read",
+   "modelled": true,
+   "url": "https://www.adafruit.com/product/2167"
+  },
+  {
+   "item": "2020 T-slot extrusion, 10 bars of 1000 mm",
+   "sku": "VEVOR",
+   "qty": 1,
+   "unit_usd": 70.9,
+   "seen": "page read",
+   "modelled": true,
+   "url": "https://www.vevor.com/linear-guide-rail-c_10531/10pcs-39-4in-1000mm-t-slot-2020-aluminum-extrusion-anodized-linear-rail-p_010731760492"
+  },
+  {
+   "item": "2020 corner brackets, 20 sets with T-nuts and M5 screws",
+   "sku": "VXB 1121-1099",
+   "qty": 1,
+   "unit_usd": 18.94,
+   "seen": "page read",
+   "modelled": false,
+   "url": "https://vxb.com/products/pack-of-20-aluminum-profile-2020-series-corner-bra"
+  },
+  {
+   "item": "Post camera: a second of the same",
+   "sku": "Arducam B0610",
+   "qty": 1,
+   "unit_usd": 139.99,
+   "seen": "listing price",
+   "modelled": true,
+   "url": "https://www.arducam.com/arducam-2-3mp-color-global-shutter-usb3-uvc-camera-module-with-onboard-isp-for-robotics-and-machine-vision.html"
+  },
+  {
+   "item": "Base plate: solid aluminium breadboard, 600 by 600 mm, M6 on a 25 mm grid",
+   "sku": "Newport M-SA2-22",
+   "qty": 1,
+   "unit_usd": 660.0,
+   "seen": "page read",
+   "modelled": true,
+   "url": "https://www.newport.com/p/M-SA2-22"
+  },
+  {
+   "item": "Wrist camera",
+   "sku": "the one the arm's kit comes with, or a small USB module",
+   "qty": 1,
+   "unit_usd": null,
+   "seen": "not priced",
+   "modelled": true
+  },
+  {
+   "item": "Light bar on the frame, Ra 95",
+   "sku": "one listing found, not read",
+   "qty": 1,
+   "unit_usd": null,
+   "seen": "to choose",
+   "modelled": false
+  },
+  {
+   "item": "Computer on the cell: NVIDIA Jetson Orin Nano Super developer kit",
+   "sku": "NVIDIA",
+   "qty": 1,
+   "unit_usd": 399.0,
+   "seen": "listing price",
+   "modelled": false
+  },
+  {
+   "item": "Camera mount, one a frame camera",
+   "sku": "depends on how the camera mounts",
+   "qty": 2,
+   "unit_usd": null,
+   "seen": "to choose",
+   "modelled": false
+  }
+ ],
+ "prices_seen": "2026-12-08, before shipping and tax"
+}

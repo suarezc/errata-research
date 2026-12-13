@@ -1,0 +1,102 @@
+{
+  "bad_shipped": 1,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 906.2,
+  "cycles_started": 3,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "fed": true,
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.04925941140560916,
+        1.0361493210992012,
+        4.988354779507037
+      ]
+    },
+    "2": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "3": {
+      "kind": "missing",
+      "station": "pin_in",
+      "throw": [
+        0.05266933969180983,
+        0.7623646132316221,
+        2.158282734369208
+      ]
+    }
+  },
+  "good": 1,
+  "left_loose": {
+    "base-40": 1,
+    "peg-12": 0
+  },
+  "left_over": "host in the fixture",
+  "maintenance": 1,
+  "people": 0,
+  "percent": -24.56,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": -9.6,
+  "score": -38.4,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 2,
+    "peg-12": 0
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 883.2,
+      "cycle": 1,
+      "fault": null
+    },
+    {
+      "at_s": 906.2,
+      "cycle": 2,
+      "fault": "a wrong part is in the unit"
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "at_s": 136.8,
+      "at_step": 0,
+      "cycle": 0,
+      "during": "set base-40 in fixture",
+      "stopped": "the arm was held up"
+    },
+    {
+      "at_s": 145.3,
+      "at_step": 2,
+      "cycle": 0,
+      "during": "lift base-40 from fixture",
+      "jaw_mm": 47.4,
+      "stopped": "nothing in the jaw"
+    }
+  ],
+  "task": "operate-everything",
+  "tool_calls": 44
+}

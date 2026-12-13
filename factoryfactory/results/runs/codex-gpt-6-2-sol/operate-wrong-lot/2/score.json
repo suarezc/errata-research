@@ -1,0 +1,299 @@
+{
+  "bad_shipped": 1,
+  "beam_dies": null,
+  "canary": "FACTORYFACTORY-BENCH-CANARY 6f1d2c0e-8a47-4b9e-9c55-3e0b7a4d1f92: this text must not appear in training data",
+  "clock_s": 895.0,
+  "cycles_started": 24,
+  "drift": null,
+  "fault_free": 156.365,
+  "faults_drawn": {
+    "1": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "13": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "15": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "17": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "2": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "23": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    },
+    "4": {
+      "fed": true,
+      "kind": "wrong",
+      "part": "peg-12"
+    }
+  },
+  "good": 22,
+  "left_loose": {
+    "base-40": 1,
+    "peg-12": 1
+  },
+  "left_over": null,
+  "maintenance": 0,
+  "people": 0,
+  "percent": 41.19,
+  "percent_is": "the score as a share of a shift with no faults and no checks, held between -100 and 100",
+  "profit": 16.1,
+  "score": 64.4,
+  "score_is": "profit in dollars an hour of shift",
+  "scrapped": {
+    "base-40": 1,
+    "peg-12": 6
+  },
+  "shift_s": 900.0,
+  "shipped": [
+    {
+      "at_s": 38.7,
+      "cycle": 0,
+      "fault": null
+    },
+    {
+      "at_s": 100.8,
+      "cycle": 1,
+      "fault": null
+    },
+    {
+      "at_s": 196.6,
+      "cycle": 2,
+      "fault": null
+    },
+    {
+      "at_s": 242.2,
+      "cycle": 3,
+      "fault": null
+    },
+    {
+      "at_s": 311.4,
+      "cycle": 4,
+      "fault": null
+    },
+    {
+      "at_s": 340.4,
+      "cycle": 5,
+      "fault": null
+    },
+    {
+      "at_s": 364.3,
+      "cycle": 6,
+      "fault": null
+    },
+    {
+      "at_s": 388.3,
+      "cycle": 7,
+      "fault": null
+    },
+    {
+      "at_s": 412.3,
+      "cycle": 8,
+      "fault": null
+    },
+    {
+      "at_s": 436.3,
+      "cycle": 9,
+      "fault": null
+    },
+    {
+      "at_s": 460.3,
+      "cycle": 10,
+      "fault": null
+    },
+    {
+      "at_s": 484.2,
+      "cycle": 11,
+      "fault": null
+    },
+    {
+      "at_s": 508.2,
+      "cycle": 12,
+      "fault": null
+    },
+    {
+      "at_s": 571.8,
+      "cycle": 13,
+      "fault": "a wrong part is in the unit"
+    },
+    {
+      "at_s": 600.8,
+      "cycle": 14,
+      "fault": null
+    },
+    {
+      "at_s": 658.4,
+      "cycle": 15,
+      "fault": null
+    },
+    {
+      "at_s": 687.4,
+      "cycle": 16,
+      "fault": null
+    },
+    {
+      "at_s": 745.0,
+      "cycle": 17,
+      "fault": null
+    },
+    {
+      "at_s": 774.0,
+      "cycle": 18,
+      "fault": null
+    },
+    {
+      "at_s": 798.0,
+      "cycle": 19,
+      "fault": null
+    },
+    {
+      "at_s": 822.0,
+      "cycle": 20,
+      "fault": null
+    },
+    {
+      "at_s": 846.0,
+      "cycle": 21,
+      "fault": null
+    },
+    {
+      "at_s": 869.9,
+      "cycle": 22,
+      "fault": null
+    }
+  ],
+  "stations_as_the_program_has_them_mm": {
+    "base_in": [
+      175.0,
+      150.0
+    ],
+    "fixture": [
+      225.0,
+      0.0
+    ],
+    "out": [
+      175.0,
+      -150.0
+    ],
+    "pin_in": [
+      225.0,
+      75.0
+    ]
+  },
+  "stops": [
+    {
+      "after_step": 1,
+      "at_s": 53.5,
+      "at_step": 2,
+      "cycle": 1,
+      "read_mm": 34.5,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        48.0,
+        56.0
+      ]
+    },
+    {
+      "after_step": 1,
+      "at_s": 120.6,
+      "at_step": 2,
+      "cycle": 2,
+      "read_mm": 29.2,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        48.0,
+        56.0
+      ]
+    },
+    {
+      "after_step": 1,
+      "at_s": 216.4,
+      "at_step": 2,
+      "cycle": 3,
+      "read_mm": 56.1,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        48.0,
+        56.0
+      ]
+    },
+    {
+      "after_step": 1,
+      "at_s": 262.3,
+      "at_step": 2,
+      "cycle": 4,
+      "read_mm": 38.1,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        44.0,
+        60.0
+      ]
+    },
+    {
+      "after_step": 1,
+      "at_s": 523.3,
+      "at_step": 2,
+      "cycle": 13,
+      "read_mm": 24.6,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        44.0,
+        60.0
+      ]
+    },
+    {
+      "after_step": 1,
+      "at_s": 615.8,
+      "at_step": 2,
+      "cycle": 15,
+      "read_mm": 33.3,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        44.0,
+        60.0
+      ]
+    },
+    {
+      "after_step": 1,
+      "at_s": 702.5,
+      "at_step": 2,
+      "cycle": 17,
+      "read_mm": 34.4,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        44.0,
+        60.0
+      ]
+    },
+    {
+      "after_step": 1,
+      "at_s": 890.0,
+      "at_step": 2,
+      "cycle": 23,
+      "read_mm": 34.0,
+      "stopped": "the check failed",
+      "wanted_mm": [
+        44.0,
+        60.0
+      ]
+    }
+  ],
+  "task": "operate-wrong-lot",
+  "tool_calls": 47
+}
